@@ -1,14 +1,14 @@
 # Scale  — max: top 20% (>= 2365)  warn: top 50% (>= 66)  basic: remaining
 # Whitelisted root domains (score = BL subdomain hits):
 #   vercel.app                               [20193]  [MAX]
-#   pages.dev                                [19424]  [MAX]
+#   pages.dev                                [19422]  [MAX]
 #   github.io                                [9357]  [MAX]
 #   netlify.app                              [7680]  [MAX]
-#   workers.dev                              [6725]  [MAX]
+#   workers.dev                              [6724]  [MAX]
 #   cloudfront.net                           [2365]  [MAX]
 #   wordpress.com                            [655]  [WARN]
 #   googleapis.com                           [450]  [WARN]
-#   b-cdn.net                                [379]  [WARN]
+#   b-cdn.net                                [380]  [WARN]
 #   amazonaws.com                            [330]  [WARN]
 #   cloudflare.net                           [213]  [WARN]
 #   azurefd.net                              [194]  [WARN]
@@ -70544,9 +70544,6 @@
   BL : docvdo.netlify.app [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
-  BL : docview.appdashview.workers.dev [url:domains.txt]
-
-  WL : *.workers.dev [static]  covers subdomain
   BL : docxseccurumm365.d0cxseccurumm365.workers.dev [url:domains.txt]
 
   WL : *.cloudfront.net [static]  covers subdomain
@@ -96795,6 +96792,9 @@
 
   WL : *.github.io [static]  covers subdomain
   BL : ihaverizzra.github.io [url:domains.txt]
+
+  WL : *.b-cdn.net [static]  covers subdomain
+  BL : ihazinegovtrts196.b-cdn.net [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : ihcq-bmmanager593352.vercel.app [url:domains.txt]
@@ -170398,9 +170398,6 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : rlns4-9kg-w66p-44h7t-20-09-2026-hh.pages.dev [url:domains.txt]
 
-  WL : *.pages.dev [static]  covers subdomain
-  BL : rls-rayls-vote.pages.dev [url:domains.txt]
-
   WL : *.netlify.app [static]  covers subdomain
   BL : rlxrbc.netlify.app [url:domains.txt]
 
@@ -170715,9 +170712,6 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : robinhud-login-secure.pages.dev [url:domains.txt]
-
-  WL : *.pages.dev [static]  covers subdomain
-  BL : robinhudcustumer.pages.dev [url:domains.txt]
 
   WL : *.github.io [static]  covers subdomain
   BL : robinhudlogiyn.github.io [url:domains.txt]
