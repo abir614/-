@@ -1738,6 +1738,34 @@ jobs:
           echo "════ common.txt (last run) ════"
           head -60 common.txt 2>/dev/null || echo "(none)"
 
+      - name: Generate AmarDNS-compatible feeds
+        run: |
+          python3 - <<'PYTHON'
+          import re
+          from pathlib import Path
+
+          label = re.compile(r"[a-z0-9_][a-z0-9_-]{0,62}", re.ASCII)
+
+          for feed, total in (("blocklist", "blocked"), ("whitelist", "whitelisted")):
+              accepted = skipped = 0
+              output = Path(f"amardns_{feed}.txt")
+              with Path(f"{feed}.txt").open(encoding="utf-8") as source, output.open("w", encoding="utf-8") as target:
+                  for line in source:
+                      rule = line.strip().lower()
+                      if not rule or rule.startswith(("#", "!")):
+                          continue
+                      name = rule.removeprefix("*.").rstrip(".")
+                      if len(name) > 253 or "." not in name or not all(label.fullmatch(part) for part in name.split(".")):
+                          skipped += 1
+                          continue
+                      target.write(rule + "\n")
+                      accepted += 1
+              if not accepted:
+                  raise SystemExit(f"Refusing to publish empty {output}")
+              Path(f"amardns_total_{total}.txt").write_text(f"{accepted:_}\n", encoding="utf-8")
+              print(f"{output}: {accepted:,} compatible rules, {skipped:,} skipped")
+          PYTHON
+
       # ── 8. Commit & push (retries on a rejected push; never overwrites others) ─
       - name: Commit outputs
         id: commit
@@ -1745,7 +1773,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           touch build_whitelist.txt
-          git add blocklist.txt whitelist.txt build_blocklist.txt build_whitelist.txt total_blocked.txt total_whitelisted.txt common.txt
+          git add blocklist.txt whitelist.txt build_blocklist.txt build_whitelist.txt total_blocked.txt total_whitelisted.txt common.txt amardns_blocklist.txt amardns_whitelist.txt amardns_total_blocked.txt amardns_total_whitelisted.txt
           if git diff --cached --quiet; then
             echo "No changes — skipping commit"
             echo "changed=false" >> "$GITHUB_OUTPUT"
