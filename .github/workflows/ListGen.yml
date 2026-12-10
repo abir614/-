@@ -1677,7 +1677,7 @@ jobs:
                   self.assertIn("*.bad.example.net", entries)
                   self.assertIn("*.malware-drop.evil-site.net", entries)
                   self.assertIn("*.static-site.org", entries)
-                  self.assertIn("*.123movies.*", entries)
+                  self.assertNotIn("*.123movies.*", entries)
                   self.assertIn("1.2.3.4", entries)
                   self.assertIn("185.220.101.5", entries)
                   self.assertNotIn("*.fine-site.org", entries)
@@ -1687,6 +1687,9 @@ jobs:
                   self.assertFalse(any("localhost" in e for e in entries))
                   wl = Path("whitelist.txt").read_text()
                   self.assertIn("*.good-site.org", wl)
+                  wl_entries = [line for line in wl.splitlines() if line and not line.startswith("#")]
+                  self.assertEqual(int(Path("total_blocked.txt").read_text()), len(entries))
+                  self.assertEqual(int(Path("total_whitelisted.txt").read_text()), len(wl_entries))
                   self.assertTrue(Path("common.txt").exists())
 
 
