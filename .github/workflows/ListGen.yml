@@ -338,6 +338,20 @@ jobs:
               return d
 
 
+          _AMARDNS_LABEL = re.compile(r"[a-z0-9_][a-z0-9_-]{0,62}", re.ASCII)
+
+          def amardns_feed_names(names: set, description: str) -> set:
+              # The writer adds the leading wildcard for wildcard entries.
+              # The resolver validates the remaining name as ordinary DNS labels.
+              accepted = {
+                  name for name in names
+                  if len(name) <= 253 and "." in name
+                  and all(_AMARDNS_LABEL.fullmatch(label) for label in name.split("."))
+              }
+              print(f"  {description}: skipped {len(names) - len(accepted):,} unsupported rules")
+              return accepted
+
+
           def _looks_ip(s: str) -> bool:
               return _is_ip(s) or bool(re.fullmatch(r"[\d.]+", s))
 
@@ -983,7 +997,11 @@ jobs:
               print("\n[4/6] Writing whitelist.txt...")
               now = datetime.now(timezone(timedelta(hours=6)))
 
-              total_wl_out = len(combined_wl) + len(wl_wildcards)
+              wl_exact_out = amardns_feed_names(combined_wl, "Whitelist exact")
+              wl_wildcard_out = amardns_feed_names(wl_wildcards, "Whitelist wildcard")
+              if not (wl_exact_out or wl_wildcard_out):
+                  raise ValueError("Refusing to publish an empty whitelist")
+              total_wl_out = len(wl_exact_out) + len(wl_wildcard_out)
               wl_header = [
                   "# ============================================================",
                   "# Generated Whitelist",
@@ -992,12 +1010,12 @@ jobs:
                   "# Source      : build_whitelist.txt  [STATIC_WHITELIST] + [WHITELIST_URLS]",
                   f"# Static      : {len(static_wl):,} domains",
                   f"# External    : {len(ext_wl):,} domains  ({len(wl_urls)} URL(s))",
-                  f"# Exact       : {len(combined_wl):,} unique domains/IPs",
-                  f"# Wildcard    : {len(wl_wildcards):,} (*.domain entries)",
+                  f"# Exact       : {len(wl_exact_out):,} unique domains",
+                  f"# Wildcard    : {len(wl_wildcard_out):,} (*.domain entries)",
                   f"# Total       : {total_wl_out:,} entries",
                   "# ============================================================",
                   "# Syntax:",
-                  "#   domain.tld   — exact: allows only that specific domain or IP.",
+                  "#   domain.tld   — exact: allows only that specific domain.",
                   "#   *.domain.tld — wildcard: allows domain.tld + ALL its subdomains.",
                   "# ============================================================",
                   "# DO NOT EDIT — regenerated automatically on every workflow run.",
@@ -1006,13 +1024,13 @@ jobs:
               ]
               with open("whitelist.txt", "w") as f:
                   f.write("\n".join(wl_header) + "\n")
-                  for d in sorted(combined_wl):
+                  for d in sorted(wl_exact_out):
                       f.write(d + "\n")
-                  if wl_wildcards:
-                      for d in sorted(wl_wildcards):
+                  if wl_wildcard_out:
+                      for d in sorted(wl_wildcard_out):
                           f.write(f"*.{d}\n")
               print(f"  ✓ whitelist.txt — {total_wl_out:,} entries"
-                    f" ({len(combined_wl):,} exact + {len(wl_wildcards):,} wildcard)")
+                    f" ({len(wl_exact_out):,} exact + {len(wl_wildcard_out):,} wildcard)")
 
               # ══════════════════════════════════════════════════════════════════
               # STEP 5 — Resolve blocklist
@@ -1070,6 +1088,8 @@ jobs:
                   print(f"  → {exact_shadowed} exact entries removed "
                         f"(ancestor wildcard already covers them)")
 
+              exact_out = amardns_feed_names(exact_out, "Blocklist exact")
+              wildcard_out = amardns_feed_names(wildcard_out, "Blocklist wildcard")
               total_out = len(wildcard_out) + len(exact_out)
               notable = {
                   d for d in (wildcard_out | exact_out)
@@ -1118,13 +1138,13 @@ jobs:
                   "#",
                   "# Syntax:",
                   "#   *.root.tld   — wildcard: blocks root.tld + ALL its subdomains.",
-                  "#   sub.root.tld — exact: blocks ONLY that specific label or IP.",
+                  "#   sub.root.tld — exact: blocks ONLY that specific label.",
                   "# ============================================================",
                   "# Stats",
                   f"#   Raw domains/IPs (all sources): {len(all_domains):,}",
                   f"#   Dropped by whitelist        : {len(dropped):,}",
                   f"#   Wildcard entries (*.d)      : {len(wildcard_out):,}",
-                  f"#   Exact entries (d only / IP) : {len(exact_out):,}",
+                  f"#   Exact entries (d only)      : {len(exact_out):,}",
                   f"#   Total output entries        : {total_out:,}",
                   f"#   Notable (pop. lists, kept)  : {len(notable):,}",
                   "# ============================================================",
@@ -1273,7 +1293,7 @@ jobs:
               print("\n[6/6] Done.")
               print(f"  blocklist.txt       : {total_out:,} entries")
               print(f"  whitelist.txt       : {total_wl_out:,} entries"
-                    f" ({len(combined_wl):,} exact + {len(wl_wildcards):,} wildcard)")
+                    f" ({len(wl_exact_out):,} exact + {len(wl_wildcard_out):,} wildcard)")
               print(f"  total_whitelisted   : {total_wl_str}")
               print(f"  common.txt          : {len(common_entries)} BL/WL conflict(s)")
               return 0
@@ -1738,34 +1758,6 @@ jobs:
           echo "════ common.txt (last run) ════"
           head -60 common.txt 2>/dev/null || echo "(none)"
 
-      - name: Generate AmarDNS-compatible feeds
-        run: |
-          python3 - <<'PYTHON'
-          import re
-          from pathlib import Path
-
-          label = re.compile(r"[a-z0-9_][a-z0-9_-]{0,62}", re.ASCII)
-
-          for feed, total in (("blocklist", "blocked"), ("whitelist", "whitelisted")):
-              accepted = skipped = 0
-              output = Path(f"amardns_{feed}.txt")
-              with Path(f"{feed}.txt").open(encoding="utf-8") as source, output.open("w", encoding="utf-8") as target:
-                  for line in source:
-                      rule = line.strip().lower()
-                      if not rule or rule.startswith(("#", "!")):
-                          continue
-                      name = rule.removeprefix("*.").rstrip(".")
-                      if len(name) > 253 or "." not in name or not all(label.fullmatch(part) for part in name.split(".")):
-                          skipped += 1
-                          continue
-                      target.write(rule + "\n")
-                      accepted += 1
-              if not accepted:
-                  raise SystemExit(f"Refusing to publish empty {output}")
-              Path(f"amardns_total_{total}.txt").write_text(f"{accepted:_}\n", encoding="utf-8")
-              print(f"{output}: {accepted:,} compatible rules, {skipped:,} skipped")
-          PYTHON
-
       # ── 8. Commit & push (retries on a rejected push; never overwrites others) ─
       - name: Commit outputs
         id: commit
@@ -1773,7 +1765,8 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           touch build_whitelist.txt
-          git add blocklist.txt whitelist.txt build_blocklist.txt build_whitelist.txt total_blocked.txt total_whitelisted.txt common.txt amardns_blocklist.txt amardns_whitelist.txt amardns_total_blocked.txt amardns_total_whitelisted.txt
+          git rm --ignore-unmatch -- amardns_blocklist.txt amardns_whitelist.txt amardns_total_blocked.txt amardns_total_whitelisted.txt
+          git add blocklist.txt whitelist.txt build_blocklist.txt build_whitelist.txt total_blocked.txt total_whitelisted.txt common.txt
           if git diff --cached --quiet; then
             echo "No changes — skipping commit"
             echo "changed=false" >> "$GITHUB_OUTPUT"
