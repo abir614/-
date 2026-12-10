@@ -1,25 +1,25 @@
 # Scale  — max: top 20% (>= 2365)  warn: top 50% (>= 66)  basic: remaining
 # Whitelisted root domains (score = BL subdomain hits):
-#   vercel.app                               [20192]  [MAX]
-#   pages.dev                                [19399]  [MAX]
+#   vercel.app                               [20193]  [MAX]
+#   pages.dev                                [19424]  [MAX]
 #   github.io                                [9357]  [MAX]
-#   netlify.app                              [7673]  [MAX]
-#   workers.dev                              [6720]  [MAX]
+#   netlify.app                              [7680]  [MAX]
+#   workers.dev                              [6725]  [MAX]
 #   cloudfront.net                           [2365]  [MAX]
 #   wordpress.com                            [655]  [WARN]
 #   googleapis.com                           [450]  [WARN]
 #   b-cdn.net                                [379]  [WARN]
-#   amazonaws.com                            [329]  [WARN]
+#   amazonaws.com                            [330]  [WARN]
 #   cloudflare.net                           [213]  [WARN]
-#   azurefd.net                              [197]  [WARN]
-#   railway.app                              [117]  [WARN]
+#   azurefd.net                              [194]  [WARN]
+#   railway.app                              [116]  [WARN]
 #   firebaseio.com                           [94]  [WARN]
 #   azurewebsites.net                        [80]  [WARN]
 #   fastly.net                               [66]  [WARN]
 #   azure.com                                [37]  [BASIC]
 #   googleusercontent.com                    [35]  [BASIC]
 #   yahoo.com                                [35]  [BASIC]
-#   google.com                               [20]  [BASIC]
+#   google.com                               [21]  [BASIC]
 #   apple.com                                [20]  [BASIC]
 #   supabase.co                              [15]  [BASIC]
 #   netflix.com                              [13]  [BASIC]
@@ -1464,9 +1464,6 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : 104920h-amexerikaekowifjsoirfawd.vercel.app [url:domains.txt]
-
-  WL : *.railway.app [static]  covers subdomain
-  BL : 1072mytechpass-production.up.railway.app [url:domains.txt]
 
   WL : *.googleusercontent.com [static]  covers subdomain
   BL : 108.117.14.34.bc.googleusercontent.com [url:abuse.ch-threatfox-hostfile.txt]
@@ -11255,6 +11252,9 @@
   BL : 9h0c-w1ri-nqm5me-qma-npcct.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 9h3np-8v4-nefp-8mu3i-20-09-2026-hh.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 9haag-ab8-rn66-jda3s-07-10-2026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -11592,6 +11592,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : a2eeuyjxg7giaegiofmg4iabbfgccyoxiabbikbtipcaegimbgledgiaemg4.vercel.app [url:domains.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : a2fg4-10.sarinajefferyunc408s3s3.workers.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : a2hgjn93.vercel.app [url:domains.txt]
@@ -20985,6 +20988,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : allocation-varlational.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : allocations-flare.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : allocations-wct.pages.dev [url:domains.txt]
@@ -40528,9 +40534,6 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : bscusdtcc.pages.dev [url:domains.txt]
 
-  WL : *.netlify.app [static]  covers subdomain
-  BL : bscverification.netlify.app [url:domains.txt]
-
   WL : *.pages.dev [static]  covers subdomain
   BL : bsdfwegwe2.pages.dev [url:domains.txt]
 
@@ -42575,6 +42578,9 @@
   BL : bybit-referral-code.vercel.app [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
+  BL : bybit-vendor-onboarding.netlify.app [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
   BL : bybitrifuhvidvjsdnkjvnsdjki.netlify.app [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
@@ -43020,9 +43026,6 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : caisse-assurancemaladie-ameli.vercel.app [url:domains.txt]
-
-  WL : *.vercel.app [static]  covers subdomain
-  BL : caixaconsultachat-six.vercel.app [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : cajaarequipaseguridadbank.netlify.app [url:domains.txt]
@@ -43659,6 +43662,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : caregatradda-2972.vercel.app [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : careplus-att.netlify.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : careplus24x7-a3.vercel.app [url:domains.txt]
@@ -46134,6 +46140,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : chain-fix.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : chain-link-governance.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : chain-link-reward.pages.dev [url:domains.txt]
@@ -49114,6 +49123,9 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : cloneofair.vercel.app [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : clonepaypal.pages.dev [url:domains.txt]
+
   WL : *.netlify.app [static]  covers subdomain
   BL : clonept.netlify.app [url:domains.txt]
 
@@ -51587,6 +51599,9 @@
   BL : coinbaserectify4.mbjb2.workers.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
+  BL : coinbases-support.vercel.app [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
   BL : coinbases-two.vercel.app [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
@@ -53091,6 +53106,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : confirm.meeet-people.workers.dev [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : confirmacion-correos.netlify.app [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : confirmacion-del-paquete-gls.netlify.app [url:domains.txt]
@@ -55431,6 +55449,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : crypto-frontend-ndv1iu9e3-jraay12s-projects.vercel.app [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : crypto-frontendtwo.vercel.app [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : crypto-i7t.netlify.app [url:domains.txt]
@@ -64893,6 +64914,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : datarep-rouge.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : datarockvalnex-engine-com.pages.dev [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : datasecure-service.vercel.app [url:domains.txt]
@@ -77957,6 +77981,9 @@
   BL : exoduse-wallet-extanssion-eight.vercel.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
+  BL : exodusextensioncom.vercel.app [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
   BL : exodusfinance.vercel.app [url:domains.txt]
 
   WL : *.azurewebsites.net [static]  covers subdomain
@@ -78012,6 +78039,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : exogenous-local-main-id29000297851.vercel.app [url:domains.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : exoneration-liberation-9a56.s4564.workers.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : exosdeuswebwallet.pages.dev [url:domains.txt]
@@ -80766,6 +80796,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : fastnos.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : fastpay-pal-helpservice-supp0rtlive24x7aac.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : fastprotocol-pumpfun.pages.dev [url:domains.txt]
@@ -84427,6 +84460,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : frelivecam.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : freneluxirissoft-digital.pages.dev [url:tif.mini.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : frequent.adam-46c.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
@@ -85464,6 +85500,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : fyuhwgjzvckxacynztseeb-hc24-hh4sau.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : fyvorawixcryptosoft-com.pages.dev [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : fzba39n-h20n.vercel.app [url:domains.txt]
@@ -88646,6 +88685,9 @@
   BL : google-mac-app.workers.dev [url:domains.txt]
 
   WL : *.google.com [static]  covers subdomain
+  BL : google-proxy-192-178-15-2.google.com [url:abuse.ch-threatfox-hostfile.txt]
+
+  WL : *.google.com [static]  covers subdomain
   BL : google-proxy-66-102-6-65.google.com [url:abuse.ch-threatfox-hostfile.txt]
 
   WL : *.google.com [static]  covers subdomain
@@ -90094,6 +90136,9 @@
   WL : *.github.io [static]  covers subdomain
   BL : guru-shreyansh.github.io [url:domains.txt]
 
+  WL : *.netlify.app [static]  covers subdomain
+  BL : gurusharnam.netlify.app [url:domains.txt]
+
   WL : *.pages.dev [static]  covers subdomain
   BL : gushalat05knvah40.pages.dev [url:domains.txt]
 
@@ -91158,9 +91203,6 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : have-chance-get-verified.vercel.app [url:domains.txt]
-
-  WL : *.pages.dev [static]  covers subdomain
-  BL : haven-google-signin-test-20261010.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : havp19-hbk14.vercel.app [url:domains.txt]
@@ -92670,6 +92712,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : help-en-us-ledger-start.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : help-expert-paypal.pages.dev [url:domains.txt]
 
   WL : *.github.io [static]  covers subdomain
   BL : help-faq-suite.github.io [url:domains.txt]
@@ -95941,6 +95986,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : hzv1a-suf-ka3m-akivx-01122026-aa.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : hzxcaq-github-io.pages.dev [url:domains.txt]
+
   WL : *.github.io [static]  covers subdomain
   BL : i-am-sherlocked21.github.io [url:domains.txt]
 
@@ -96444,6 +96492,9 @@
 
   WL : *.netlify.app [static]  covers subdomain
   BL : idef2025-com-tr-files-drive-account.netlify.app [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : idenisos.netlify.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : identechinc-7mc.pages.dev [url:domains.txt]
@@ -97982,9 +98033,6 @@
   BL : ingresamanualahoramiga.netlify.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
-  BL : ingresarprodubanco-ec.vercel.app [url:domains.txt]
-
-  WL : *.vercel.app [static]  covers subdomain
   BL : ingresos-itau.vercel.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -99249,6 +99297,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : instagram-login-16-4.vercel.app [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : instagram-login-account.vercel.app [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : instagram-login-annapvt.netlify.app [url:domains.txt]
@@ -111379,6 +111430,9 @@
   WL : *.github.io [static]  covers subdomain
   BL : leywino.github.io [url:domains.txt]
 
+  WL : *.vercel.app [static]  covers subdomain
+  BL : leyyaeom2b-1712cb4013.vercel.app [url:domains.txt]
+
   WL : *.github.io [static]  covers subdomain
   BL : lezter11.github.io [url:domains.txt]
 
@@ -113316,6 +113370,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : livetrustapphelp.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : livetrustwallethelp.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : livetrustwalletsnycs.vercel.app [url:domains.txt]
@@ -115570,6 +115627,9 @@
   WL : *.netlify.app [static]  covers subdomain
   BL : lucky-seahorse-8982b2.netlify.app [url:domains.txt]
 
+  WL : *.netlify.app [static]  covers subdomain
+  BL : lucky-sfogliatella-8dd0d5.netlify.app [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : lucky-stark.vercel.app [url:domains.txt]
 
@@ -116208,6 +116268,9 @@
 
   WL : *.github.io [static]  covers subdomain
   BL : m6839.github.io [url:domains.txt]
+
+  WL : *.amazonaws.com [static]  covers subdomain
+  BL : m6b46790.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : m6b9a-f8f-1s7f-mk6e3-03122026-aa.pages.dev [url:domains.txt]
@@ -120110,10 +120173,16 @@
   BL : messenger-clone-phi.vercel.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
+  BL : messenger-clone-pi.vercel.app [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
   BL : messenger-clone-pink.vercel.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : messenger-clone-psi.vercel.app [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : messenger-clone-rho.vercel.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : messenger-clone-sigma-eight.vercel.app [url:domains.txt]
@@ -120876,6 +120945,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : meta-burstx.pages.dev [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : meta-business-center-appeal-1410.vercel.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : meta-business-center-complaint.vercel.app [url:domains.txt]
@@ -131856,6 +131928,9 @@
 
   WL : *.github.io [static]  covers subdomain
   BL : mobilmobilananak.github.io [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : mobiltracikdenizbasvuru.vercel.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : mobilyx1.pages.dev [url:domains.txt]
@@ -144098,6 +144173,9 @@
   BL : nodesxyz.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : nodesync-dapp.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : nodeunifxings.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
@@ -144159,6 +144237,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : noisy-shadow-493c.wastrer.workers.dev [url:domains.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : noisy-sun-3e1e.tim-21d.workers.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : noisy-sun-c829.izupanel.workers.dev [url:domains.txt]
@@ -149292,9 +149373,6 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : opensea-mints-nfts09.vercel.app [url:domains.txt]
-
-  WL : *.vercel.app [static]  covers subdomain
-  BL : opensea-mintslive98.vercel.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : opensea-mintss-nfts01.vercel.app [url:domains.txt]
@@ -154652,6 +154730,9 @@
   BL : paypal-3vv.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : paypal-4lx.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : paypal-52a.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -154696,11 +154777,17 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : paypal-clone.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paypal-command-center.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : paypal-create-trustly-order.alexskeioslav.workers.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : paypal-d8f.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paypal-ds9.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : paypal-emu.pages.dev [url:domains.txt]
@@ -154735,6 +154822,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : paypal-p9w12fn83l18gz3.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paypal-payment.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : paypal-payment.workers.dev [url:domains.txt]
 
@@ -154767,6 +154857,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : paypal-services.pages.dev [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : paypal-signin.netlify.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : paypal-taupe-theta.vercel.app [url:domains.txt]
@@ -154813,6 +154906,9 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : paypalkasra.workers.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paypall-support-8e5.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : paypall.com-support.workers.dev [url:domains.txt]
 
@@ -154834,11 +154930,17 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : paypalphish.vercel.app [url:domains.txt]
 
+  WL : *.workers.dev [static]  covers subdomain
+  BL : paypalrassl.workers.dev [url:domains.txt]
+
   WL : *.pages.dev [static]  covers subdomain
   BL : paypalsoncallhelp09s.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : paypalsupport.com-support.workers.dev [url:domains.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : paypalsupport910.workers.dev [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : paypalverification.netlify.app [url:domains.txt]
@@ -159044,6 +159146,9 @@
   BL : power.myuminlwinhtangtc.workers.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : poweredbypaypal5.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : powerrrrr.pages.dev [url:domains.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
@@ -159723,9 +159828,6 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : preminv.pages.dev [url:domains.txt]
-
-  WL : *.vercel.app [static]  covers subdomain
-  BL : premiosvivasorte.vercel.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : premium-netflix.vercel.app [url:domains.txt]
@@ -160548,9 +160650,6 @@
 
   WL : *.netlify.app [static]  covers subdomain
   BL : produbancocreditos.netlify.app [url:domains.txt]
-
-  WL : *.vercel.app [static]  covers subdomain
-  BL : produbanprestarapidoec.vercel.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : produbanprestayatarjetas.vercel.app [url:domains.txt]
@@ -166148,9 +166247,6 @@
   BL : rblx-copier.vercel.app [url:small.oisd.nl]
 
   WL : *.netlify.app [static]  covers subdomain
-  BL : rblx-create.netlify.app [url:domains.txt]
-
-  WL : *.netlify.app [static]  covers subdomain
   BL : rbox10.netlify.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -170301,6 +170397,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : rlns4-9kg-w66p-44h7t-20-09-2026-hh.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : rls-rayls-vote.pages.dev [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : rlxrbc.netlify.app [url:domains.txt]
@@ -176710,9 +176809,6 @@
   WL : *.github.io [static]  covers subdomain
   BL : shanzaniz.github.io [url:domains.txt]
 
-  WL : *.azurefd.net [static]  covers subdomain
-  BL : shao2-faeud9e8gherf8a2.z02.azurefd.net [url:domains.txt]
-
   WL : *.github.io [static]  covers subdomain
   BL : sharathes.github.io [url:domains.txt]
 
@@ -177223,9 +177319,6 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : shop9.vercel.app [url:domains.txt]
 
-  WL : *.vercel.app [static]  covers subdomain
-  BL : shopcooktop.vercel.app [url:domains.txt]
-
   WL : *.netlify.app [static]  covers subdomain
   BL : shopducnguyen.netlify.app [url:domains.txt]
 
@@ -177631,9 +177724,6 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : signalerymax-fin-com.pages.dev [url:tif.mini.txt]
 
-  WL : *.vercel.app [static]  covers subdomain
-  BL : signdocs-beta.vercel.app [url:domains.txt]
-
   WL : *.workers.dev [static]  covers subdomain
   BL : signifylabs.workers.dev [url:domains.txt]
 
@@ -178014,6 +178104,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : skibididurmum.pages.dev [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : skicklig-finvorotech-com.pages.dev [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : skill-game-ifood.vercel.app [url:domains.txt]
@@ -180662,6 +180755,9 @@
   BL : sp3ct-karnel-biz8-volrik-fasen.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : sp3ct10-dorleko-biz-kavzaro-9z2.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : sp490-8pl-7v6z-bz24y-08-10-2026-hh.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -181764,6 +181860,9 @@
 
   WL : *.netlify.app [static]  covers subdomain
   BL : spotifycloneayu.netlify.app [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : spotifyclonebyadarsh.netlify.app [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : spotifyclonebysaiteja.netlify.app [url:domains.txt]
@@ -185851,9 +185950,6 @@
   WL : *.netlify.app [static]  covers subdomain
   BL : sweetkittycraft.netlify.app [url:domains.txt]
 
-  WL : *.azurefd.net [static]  covers subdomain
-  BL : swer-e7csdkeahwashebs.z03.azurefd.net [url:domains.txt]
-
   WL : *.pages.dev [static]  covers subdomain
   BL : swiceth-cim0-redir.pages.dev [url:domains.txt]
 
@@ -186822,9 +186918,6 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : tarjetasdecredito-colombia.vercel.app [url:domains.txt]
-
-  WL : *.vercel.app [static]  covers subdomain
-  BL : tarjetasprodubancsosiality.vercel.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : tarnex-malver-biz-helvik-sandor-sp10ct12.pages.dev [url:domains.txt]
@@ -187956,9 +188049,6 @@
 
   WL : *.netlify.app [static]  covers subdomain
   BL : thecourierguy3678.netlify.app [url:domains.txt]
-
-  WL : *.netlify.app [static]  covers subdomain
-  BL : thecourierguydept.netlify.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : thedaovalidatorv212.pages.dev [url:domains.txt]
@@ -192196,6 +192286,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : tyn-ulp5c-o5z1o-0ezzi-4l1e3.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tynavocoresystem-com.pages.dev [url:tif.mini.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : type-2025-nfrl.vercel.app [url:domains.txt]
 
@@ -195233,6 +195326,9 @@
   BL : vaskmarn-biz-flunvund-brelqesh.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : vaskmarn-biz-plendvost-flurqar.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : vaskrel-bizz-plomvund-trendix.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -197357,6 +197453,9 @@
   BL : vodafone-admin-app.netlify.app [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
+  BL : vodafone-ar.netlify.app [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
   BL : vodafone-elsherif.netlify.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -197607,6 +197706,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : votecontest.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : voted-chain-link.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : voteforambassador.pages.dev [url:domains.txt]
@@ -198868,6 +198970,9 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : waltester-official-programe.vercel.app [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : walutnik-digital.pages.dev [url:tif.mini.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : wan1cghebysv66lrkje5mtzbjo1wqtbbyysf39-cg1108s.vercel.app [url:domains.txt]
 
@@ -198897,9 +199002,6 @@
 
   WL : *.github.io [static]  covers subdomain
   BL : wanderson-a-timoteo.github.io [url:domains.txt]
-
-  WL : *.azurefd.net [static]  covers subdomain
-  BL : wang1-hhg8cfabceg7c4b6.z02.azurefd.net [url:domains.txt]
 
   WL : *.github.io [static]  covers subdomain
   BL : wannacryransomware.github.io [url:domains.txt]
@@ -200116,6 +200218,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : weetest-ops.pages.dev [url:domains.txt]
 
+  WL : *.netlify.app [static]  covers subdomain
+  BL : weetran-sfer-0456ec.netlify.app [url:domains.txt]
+
   WL : *.pages.dev [static]  covers subdomain
   BL : weexo.pages.dev [url:domains.txt]
 
@@ -200484,6 +200589,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : wevvv-de-cr-dito-1.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : wewe-paypal-sandbox-test.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : wexewxewx-dbp.pages.dev [url:domains.txt]
