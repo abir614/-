@@ -1,39 +1,39 @@
 # Scale  — max: top 20% (>= 450)  warn: top 50% (>= 24)  basic: remaining
 # Whitelisted root domains (score = BL subdomain hits):
 #   cloudfront.net                           [2235]  [MAX]
-#   pages.dev                                [1830]  [MAX]
-#   vercel.app                               [544]  [MAX]
-#   workers.dev                              [507]  [MAX]
+#   pages.dev                                [2167]  [MAX]
+#   vercel.app                               [562]  [MAX]
+#   workers.dev                              [521]  [MAX]
 #   googleapis.com                           [450]  [MAX]
-#   amazonaws.com                            [337]  [WARN]
-#   netlify.app                              [251]  [WARN]
+#   amazonaws.com                            [340]  [WARN]
+#   netlify.app                              [262]  [WARN]
 #   cloudflare.net                           [212]  [WARN]
 #   b-cdn.net                                [142]  [WARN]
 #   fastly.net                               [55]  [WARN]
-#   github.io                                [51]  [WARN]
+#   github.io                                [53]  [WARN]
 #   yahoo.com                                [35]  [WARN]
-#   azure.com                                [26]  [WARN]
+#   azure.com                                [25]  [WARN]
 #   railway.app                              [24]  [WARN]
 #   apple.com                                [20]  [BASIC]
 #   google.com                               [19]  [BASIC]
 #   supabase.co                              [15]  [BASIC]
 #   netflix.com                              [13]  [BASIC]
+#   googleusercontent.com                    [11]  [BASIC]
 #   azurewebsites.net                        [11]  [BASIC]
 #   nvidia.com                               [11]  [BASIC]
 #   firebaseio.com                           [11]  [BASIC]
-#   googleusercontent.com                    [10]  [BASIC]
 #   microsoft.com                            [10]  [BASIC]
 #   akamaized.net                            [10]  [BASIC]
 #   substack.com                             [9]  [BASIC]
 #   reddit.com                               [9]  [BASIC]
 #   spotify.com                              [8]  [BASIC]
+#   azurefd.net                              [8]  [BASIC]
 #   opera.com                                [8]  [BASIC]
 #   wordpress.com                            [8]  [BASIC]
 #   redhat.com                               [8]  [BASIC]
 #   paypal.com                               [8]  [BASIC]
 #   amazon.com                               [7]  [BASIC]
 #   azureedge.net                            [7]  [BASIC]
-#   azurefd.net                              [7]  [BASIC]
 #   mozilla.org                              [6]  [BASIC]
 #   snapchat.com                             [6]  [BASIC]
 #   box.com                                  [6]  [BASIC]
@@ -268,7 +268,13 @@
   BL : 009090334mn.vercel.app [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 00fjt-16q-dfug-oib2x-12122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 03n3uol.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 046928845170-4307434-igtpvxu-lw2r1qzmwmm7-npvoyt1x4gn4.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : 04x5w-808-kwnz-qgolu-10-10-2026-hh.pages.dev [url:domains.txt]
@@ -286,13 +292,22 @@
   BL : 0g-auth-check.vercel.app [url:abuse.ch-threatfox-hostfile.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 0jncd-qnd-l033-a2vct-12122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 0jt3l-brf-xe9v-ak5kc-13122026-aa.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : 0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 0qozz5-y76-kfys-yuv-9nmnq7.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 0rlcr-q4v-1qkj-p0bj2-13122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 0savp-ym3-5c03-m7mk2-14122026-aa.pages.dev [url:domains.txt]
 
   WL : *.substack.com [static]  covers subdomain
   BL : 0x00000000000.substack.com [url:tif.mini.txt]
@@ -305,6 +320,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : 1.b95541987.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 10090900007677-3434409-noiu-ere0909-vcfuuyt-00077700885560.pages.dev [url:domains.txt]
 
   WL : *.b-cdn.net [static]  covers subdomain
   BL : 102-orp-diordna.b-cdn.net [url:doh-vpn-proxy-bypass.txt]
@@ -411,9 +429,6 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : 11emv-bee-jt9d-v9a5b-13122026-aa.pages.dev [url:domains.txt]
 
-  WL : *.workers.dev [static]  covers subdomain
-  BL : 120630151wang.workers.dev [url:domains.txt]
-
   WL : *.googleapis.com [static]  covers subdomain
   BL : 1231069676-doradztwo.storage.googleapis.com [url:tif.mini.txt]
 
@@ -452,6 +467,9 @@
 
   WL : *.googleusercontent.com [static]  covers subdomain
   BL : 151.11.64.136.bc.googleusercontent.com [url:abuse.ch-threatfox-hostfile.txt]
+
+  WL : *.googleusercontent.com [static]  covers subdomain
+  BL : 156.137.22.34.bc.googleusercontent.com [url:abuse.ch-threatfox-hostfile.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : 1561909197.workers.dev [url:domains.txt]
@@ -534,6 +552,9 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : 185tyesy.vercel.app [url:tif.mini.txt]
 
+  WL : *.googleusercontent.com [static]  covers subdomain
+  BL : 186.238.205.35.bc.googleusercontent.com [url:abuse.ch-threatfox-hostfile.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : 186tyesy.vercel.app [url:tif.mini.txt]
 
@@ -577,6 +598,9 @@
   BL : 1pxsc-5rt-rzcc-gaikv-22-11-2026-aa.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 1r7s-j2ad5t-f1hxm-bt19aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 1tyo6-ozo-r22y-yhk2g-13122026-aa.pages.dev [url:domains.txt]
 
   WL : *.fastly.net [static]  covers subdomain
@@ -606,11 +630,14 @@
   WL : *.amazonaws.com [static]  covers subdomain
   BL : 21drwafratw4hl5ya92p.s3.amazonaws.com [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 21urr-79c-a5g6-ejzqh-14122026-aa.pages.dev [url:domains.txt]
+
   WL : *.googleapis.com [static]  covers subdomain
   BL : 2220875948-doradztwo.storage.googleapis.com [url:tif.mini.txt]
 
-  WL : *.googleusercontent.com [static]  covers subdomain
-  BL : 237.155.73.34.bc.googleusercontent.com [url:abuse.ch-threatfox-hostfile.txt]
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 2402iosxxxicloudliveishere.pages.dev [url:domains.txt]
 
   WL : *.googleusercontent.com [static]  covers subdomain
   BL : 243.66.97.34.bc.googleusercontent.com [url:abuse.ch-threatfox-hostfile.txt]
@@ -621,17 +648,38 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : 260120.vercel.app [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 26yr4-r7k-oaj5-4wmbu-14122026-aa.pages.dev [url:domains.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : 2d4e5f6-7a8b-4c2d-9e1f-3b5a7c8d9e0fc.s3.us-east-1.amazonaws.com [url:abuse.ch-threatfox-hostfile.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 2ixtl-nas-86ml-9cfcr-14122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 2j9ow-q2g-1el8-6i72a-14122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 2l5p8-yc9-tapm-4j13o-15-10-2026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 2ma21ana1.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 2o7ks-xi7-v298-a2l3j-14122026-aa.pages.dev [url:domains.txt]
 
   WL : 2performant.com [url:whitelist-referral.txt]
   BL : 2performant.com [url:filter_1.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 2r8v3-yx5-skaq-k24si-14122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 2whatsappsex-app.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 2xqxz-d4y-1tc8-ljvpy-15122026-aa.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : 32534a34e6004c3180746df5a4d459ab.s3.eu-north-1.amazonaws.com [url:tif.mini.txt]
@@ -645,11 +693,17 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : 34234324.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 36n61gzv0-sfkojok-1xpuafhmd-ton2q7gjsf.pages.dev [url:domains.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : 37be4d7f4c7b5e.s3.ap-northeast-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : 37er19htfd.execute-api.us-east-1.amazonaws.com [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 3ewkg-gjk-kopq-g3ehz-17-09-2026-hh.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : 3gpb6-ykd-502z-wz6ya-13122026-aa.pages.dev [url:domains.txt]
@@ -687,8 +741,14 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : 416mr-i2h-y19i-9pfhv-14122026-aa.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 427li-7bz-87l8-rmivk-14122026-aa.pages.dev [url:domains.txt]
+
   WL : *.googleapis.com [static]  covers subdomain
   BL : 4290042901-doradztwo.storage.googleapis.com [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 4491836905-hb04rj8p-7121575579-p2ryk08.pages.dev [url:domains.txt]
 
   WL : *.googleapis.com [static]  covers subdomain
   BL : 4660389650-prawnicy.storage.googleapis.com [url:tif.mini.txt]
@@ -703,6 +763,9 @@
   BL : 4960230184-doradztwo.storage.googleapis.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 4av4b-j7s-51qc-00cbq-14122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 4eri4-mb8-ih9u-g1jhr-13122026-aa.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
@@ -712,7 +775,13 @@
   BL : 4hfvbao1ea.execute-api.ap-northeast-2.amazonaws.com [url:filter_1.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 4i1o1-6rt-uy8l-kr3jg-15122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 4jfyq-mog-g0ie-61njc-13122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 4jh7q-hhh-qzyf-pcs2u-14122026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : 4kauc-93y-sbhk-mrxjc-13122026-aa.pages.dev [url:domains.txt]
@@ -731,6 +800,12 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : 4r9fw-afr-vizr-uzcdb-13122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 4t4u-u0c-3ak8j8-g0rk4-hnx1c.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 4yk64-fs0-6p6x-wgcus-14122026-aa.pages.dev [url:domains.txt]
 
   WL : *.googleapis.com [static]  covers subdomain
   BL : 5020094113-doradztwo.storage.googleapis.com [url:tif.mini.txt]
@@ -1050,6 +1125,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : 5kb4n-pqb-9dsr-4lpg9-13122026-aa.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 5lfx7-xpa-tovv-efsp7-14122026-aa.pages.dev [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app [url:tif.mini.txt]
 
@@ -1190,6 +1268,9 @@
 
   WL : *.googleapis.com [static]  covers subdomain
   BL : 6581959769-prawnicy.storage.googleapis.com [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 65y757yuynjhng.pages.dev [url:domains.txt]
 
   WL : *.googleapis.com [static]  covers subdomain
   BL : 6652869514-prawnicy.storage.googleapis.com [url:tif.mini.txt]
@@ -1441,6 +1522,9 @@
   BL : 6955282544532253.6583349354412048645696401555924s2nnms90n.workers.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 6ctk3-gf4-rwr3-vmomj-13122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 6cvl3-47j-lt2t-witnh-15-10-2026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -1643,6 +1727,12 @@
 
   WL : *.fastly.net [static]  covers subdomain
   BL : 7q1z79gxsi.global.ssl.fastly.net [url:small.oisd.nl]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 7qemj-bkc-qa7t-8iral-13122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 7qhq6-5fc-s4ym-g7o6f-13122026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : 7r75x-v0f-kfxh-vezsa-13122026-aa.pages.dev [url:domains.txt]
@@ -1944,6 +2034,9 @@
   WL : *.amazonaws.com [static]  covers subdomain
   BL : 8tiodxhk8a.execute-api.us-east-1.amazonaws.com [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 8tozi-tx8-jlnr-hay1z-14122026-aa.pages.dev [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : 8wdkekpqx583g6k5pyu3rzariznktzm21-hiu23.vercel.app [url:tif.mini.txt]
 
@@ -2086,10 +2179,16 @@
   BL : 9930541982-prawnicy.storage.googleapis.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : 995867222-nixrz5izvq-zuybuwlpwi-ejlr2u79p7.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : 9gtk4-02z-gxec-0ag5d-24-11-2026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : 9or-4k9xqo-fe3-ifmc-ro16k.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : 9vcv4-o1h-81zl-948nr-14122026-aa.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : 9w2zed1szg.execute-api.us-east-1.amazonaws.com [url:filter_1.txt]
@@ -2208,9 +2307,6 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : abcvipsafepage.public-f1c.workers.dev [url:gambling.mini.txt]
 
-  WL : *.workers.dev [static]  covers subdomain
-  BL : abdelrahmanelshenawy886.workers.dev [url:domains.txt]
-
   WL : *.netlify.app [static]  covers subdomain
   BL : abyssal-hunter.netlify.app [url:doh-vpn-proxy-bypass.txt]
 
@@ -2276,6 +2372,9 @@
 
   WL : acemlnb.com [url:whitelist-referral.txt]
   BL : acemlnb.com [url:serverlist.php?hostformat=hosts&showintro=0&mimetype=plainte]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : acessochat.vercel.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : acg-group-roblox-medal.pages.dev [url:domains.txt]
@@ -2517,6 +2616,12 @@
   WL : *.spotify.com [static]  covers subdomain
   BL : aet.spotify.com [url:small.oisd.nl]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : afb3mhd8ts-yyu28n1y-198outksu-p4qwjxypto.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : affbs-4l1-hgwy-rs8nx-14122026-aa.pages.dev [url:domains.txt]
+
   WL : affiliatefuture.com [url:whitelist-referral.txt]
   BL : affiliatefuture.com [url:filter_1.txt]
 
@@ -2556,6 +2661,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : agilvaltrix-shop.pages.dev [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : ahnlabgpt-digital.pages.dev [url:tif.mini.txt]
+
   WL : *.b-cdn.net [static]  covers subdomain
   BL : ahoy-internal-ads-hv.b-cdn.net [url:small.oisd.nl]
 
@@ -2579,6 +2687,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : airbnb-clone-six-chi.vercel.app [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : airbnb-clone-tawny-ten.vercel.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : airbnb-housing.vercel.app [url:domains.txt]
@@ -2642,9 +2753,6 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : algofinlotemax-click.pages.dev [url:tif.mini.txt]
-
-  WL : *.workers.dev [static]  covers subdomain
-  BL : alhafizabbas2019.workers.dev [url:domains.txt]
 
   WL : *.fastly.net [static]  covers subdomain
   BL : ali-in-a-new-dress.global.ssl.fastly.net [url:doh-vpn-proxy-bypass.txt]
@@ -2723,6 +2831,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : amazon-clone-sidharth-das-projects.vercel.app [url:tif.mini.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : amazon-clone-web-zohaib-memons-projects.vercel.app [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : amazongeneralconfigurationservercity.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
@@ -2928,6 +3039,9 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : ap-phi-gilt.vercel.app [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : apexcapital2u-digital.pages.dev [url:tif.mini.txt]
+
   WL : *.apple.com [static]  covers subdomain
   BL : api-adservices.apple.com [url:small.oisd.nl]
 
@@ -3009,11 +3123,20 @@
   WL : *.netlify.app [static]  covers subdomain
   BL : appealcenter.netlify.app [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : apple-pay-lander.pages.dev [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : apple-website-responsive.vercel.app [url:domains.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : apps-ivacy.s3.amazonaws.com [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : appsdeutschebankde.netlify.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : appwn-22a-y1eg-l01gb-14122026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : aquaguard-mission-control.pages.dev [url:domains.txt]
@@ -3029,6 +3152,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : arbivex-shop.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : arborcapital-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : argentibitflow-shop.pages.dev [url:tif.mini.txt]
@@ -3066,6 +3192,12 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : aspivethx-click.pages.dev [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : asset-pack-for-roblox.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : astcf-1vm-p10t-bnxbo-14122026-aa.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : asterion-elysium-d1ea.s2506083.workers.dev [url:domains.txt]
 
@@ -3095,6 +3227,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : astronevoenlycs-shop.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : ataturkmirasfonu-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.archive.org [static]  covers subdomain
   BL : athena.archive.org [url:small.oisd.nl]
@@ -3128,6 +3263,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : aurora-capital-digital.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : aurumx-digital.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : aurvenixt-click.pages.dev [url:tif.mini.txt]
@@ -3174,6 +3312,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : automindgr-pro.pages.dev [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : automindpy-digital.pages.dev [url:tif.mini.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : autumn-band-6aa1.lcaeuoabn.workers.dev [url:tif.mini.txt]
 
@@ -3188,6 +3329,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : avelixio-pro.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : avinovaproia-shop.pages.dev [url:tif.mini.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : avocent.netlify.app [url:domains.txt]
@@ -3220,10 +3364,19 @@
   BL : ayccacy93qie7xe.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : ayy0k-vd2-68n2-3b6ws-14122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : ayzjd-s8j-78fb-d5g6w-13122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : az9fs-65d-b5u5-qg1f9-13122026-aa.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : aznude.workers.dev [url:small.oisd.nl]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : azul-american-airlines.pages.dev [url:domains.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : azuracast.ajh.boats.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
@@ -3246,6 +3399,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : b5v9e-9ix-glxq-ubk1o-12122026-aa.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : b6i7-3qtmj-h0vwai-j1p2uf.pages.dev [url:domains.txt]
+
   WL : *.netlify.app [static]  covers subdomain
   BL : b71240031-d877-44e7-84f7-b418b8fa25e5.netlify.app [url:tif.mini.txt]
 
@@ -3254,6 +3410,9 @@
 
   WL : *.netlify.app [static]  covers subdomain
   BL : b75182308-c0d5-4456-b5a9-843c0586c7d4.netlify.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : b8dwo-e5y-78x7-ii18j-14122026-aa.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : b90yos5l-2jmvflsqwtd.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
@@ -3269,6 +3428,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : babygirl-kohl.vercel.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : bagby-2i2-5i3s-80ds5-14122026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : balticpipe-pro.pages.dev [url:tif.mini.txt]
@@ -3296,6 +3458,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : bases2608.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : basis-invion-site.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : basis-invionpro-com.pages.dev [url:tif.mini.txt]
@@ -3370,6 +3535,9 @@
   BL : bee-apps.s3.us-east-2.amazonaws.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : belquro-kxt-zenravi-a9x7dp52-ant.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : belravi-kxt-qanqela-c6x8dw27.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -3389,6 +3557,12 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : berqumi-kxt-zelveta-r3t8fc52.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : best-games-to-build-in-roblox-studio.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : best-roblox-games-strategy.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : best-roblox-ultras-games.pages.dev [url:domains.txt]
@@ -3591,6 +3765,9 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : bn3e-10.karlyramo544307gwh9bpfk.workers.dev [url:domains.txt]
 
+  WL : *.workers.dev [static]  covers subdomain
+  BL : bncclientes.enlineabnc02.workers.dev [url:domains.txt]
+
   WL : *.pages.dev [static]  covers subdomain
   BL : bnjhuywesdfgvb.pages.dev [url:domains.txt]
 
@@ -3663,6 +3840,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : boursaai-digital.pages.dev [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : boys-and-girls-hangout-roblox.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : bpatient-bonus-b0ab.titushoustonuseh.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
@@ -3703,6 +3883,9 @@
   BL : bremse-ejeqc2btebc9dmee.z01.azurefd.net [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : bridges-trez.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : brightcapitgate-pro.pages.dev [url:tif.mini.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
@@ -3725,6 +3908,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : broken-violate-code-95676511a.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : broker-ex-com.pages.dev [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : bromineproxy.netlify.app [url:doh-vpn-proxy-bypass.txt]
@@ -3831,6 +4017,9 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : build-asdasd.4b3a91fd1b35ab2d023f5d71713a6c00.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : build-your-own-house-roblox-games.pages.dev [url:domains.txt]
+
   WL : *.b-cdn.net [static]  covers subdomain
   BL : buiropt.b-cdn.net [url:tif.mini.txt]
 
@@ -3862,6 +4051,9 @@
   BL : business-for-brandexon-4wd.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-brandexon-5zn.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-brandova-894.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -3872,6 +4064,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-clienvia.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-collabent-3lv.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-collabent-vk7.pages.dev [url:domains.txt]
@@ -3892,6 +4087,9 @@
   BL : business-for-corporify.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-corporiva-aj9.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-corporiva.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -3901,16 +4099,31 @@
   BL : business-for-corporova-ezo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-creatrixo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-creolink-a69.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-creolink-sdz.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-creolink.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-creonity.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-creovent-1pl.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-creovent-dk4.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-creovent-tuk.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-creovent.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-developiq-1ud.pages.dev [url:domains.txt]
@@ -3937,6 +4150,9 @@
   BL : business-for-entrevox-4k2.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-entrevox-d0n.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-entrevox.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -3950,6 +4166,12 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-expanvia-37q.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-expanvia-a9e.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-expanvia-avx.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-expanvia.pages.dev [url:domains.txt]
@@ -3970,10 +4192,19 @@
   BL : business-for-gaintrix.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-grovantis-3vh.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-grovantis-8zz.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-grovantis-cb0.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-groventa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-grovora-qcz.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-growenta.pages.dev [url:domains.txt]
@@ -3982,13 +4213,25 @@
   BL : business-for-growentra-10a.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-growentra-9au.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-growentra-dos.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-growentra.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-innogain-8mp.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-innogain.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-innosynq-7o6.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-innosynq-dtr.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-innovatra.pages.dev [url:domains.txt]
@@ -4003,6 +4246,9 @@
   BL : business-for-innoventra-f27.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-innoventra.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-innovexa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -4012,10 +4258,16 @@
   BL : business-for-innovexia-n41.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-innovexia.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-invencta-1wv.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-invencta-eyb.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-invencta.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-inventiq.pages.dev [url:domains.txt]
@@ -4039,6 +4291,9 @@
   BL : business-for-markentra-3gf.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-markentra-5v3.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-markentra-9ae.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -4046,6 +4301,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-marketrax.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-optivora-87v.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-optiwise.pages.dev [url:domains.txt]
@@ -4057,6 +4315,9 @@
   BL : business-for-perforiq.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-performa-1gw.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-performa-1he.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -4064,6 +4325,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-performance-empowerment-network.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-performiq-eje.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-pivotra-29r.pages.dev [url:domains.txt]
@@ -4084,6 +4348,9 @@
   BL : business-for-prodexus.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-progresiq.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-progresva.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -4093,7 +4360,16 @@
   BL : business-for-prospenra-7c6.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-prospenra-9y9.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-prospenra-a3z.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-scalenex.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-scalenix.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-soluvex.pages.dev [url:domains.txt]
@@ -4108,7 +4384,13 @@
   BL : business-for-stratexa-1ce.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-stratexa-917.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : business-for-stratexa-xb7.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : business-for-stratexa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : business-for-stratovia.pages.dev [url:domains.txt]
@@ -4194,6 +4476,9 @@
   WL : *.amazonaws.com [static]  covers subdomain
   BL : c7ayqlpj789f.s3-website-us-east-1.amazonaws.com [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : c7o5v-l47-srm9-osat1-12122026-aa.pages.dev [url:domains.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : cae8pwvkdvz9lysyfx2j.s3.amazonaws.com [url:tif.mini.txt]
 
@@ -4227,6 +4512,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : caldoravirexon-click.pages.dev [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : call-ledger-20v.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : calm-sun-283a.ianzyvnee.workers.dev [url:tif.mini.txt]
 
@@ -4246,7 +4534,13 @@
   BL : camp.4b3a91fd1b35ab2d023f5d71713a6c00.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : campaign-analysis-dashboard-hub.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : campaign-analytics-data-center.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : campaign-monitoring-control-center.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : campaign-performance-metrics-center.pages.dev [url:domains.txt]
@@ -4259,6 +4553,12 @@
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : canaanstoneworks.com.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.amazonaws.com [static]  covers subdomain
+  BL : canaryb81d71c4e995.yrhy0b.c9.kafka.eu-central-1.amazonaws.com [url:domains.txt]
+
+  WL : *.amazonaws.com [static]  covers subdomain
+  BL : canaryc08fbfc0363c.ygi7iu.c2.kafka.eu-north-1.amazonaws.com [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : cancelarprocesodeeliminacion.vercel.app [url:tif.mini.txt]
@@ -4426,6 +4726,9 @@
   BL : chainatarax500-pro.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : chainfirm.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : chainlotemax-pro-pro.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -4526,9 +4829,6 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : citi-app.workers.dev [url:tif.mini.txt]
-
-  WL : *.workers.dev [static]  covers subdomain
-  BL : citici8002.workers.dev [url:domains.txt]
 
   WL : cj.com [url:whitelist-referral.txt]
   BL : cj.com [url:serverlist.php?hostformat=hosts&showintro=0&mimetype=plainte]
@@ -4656,6 +4956,9 @@
   WL : *.cloudflare.net [static]  covers subdomain
   BL : classlink.com.de.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.netlify.app [static]  covers subdomain
+  BL : classy-naiad-6c466b.netlify.app [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : claude-flare-verification.vercel.app [url:abuse.ch-threatfox-hostfile.txt]
 
@@ -4706,6 +5009,9 @@
 
   WL : clicktale.net [url:whitelist-referral.txt]
   BL : clicktale.net [url:filter_1.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : clickunionbnk.pages.dev [url:domains.txt]
 
   WL : *.braintreegateway.com [static]  covers subdomain
   BL : client-analytics.braintreegateway.com [url:filter_1.txt]
@@ -4845,6 +5151,9 @@
   WL : *.azureedge.net [static]  covers subdomain
   BL : connext-cdn.azureedge.net [url:small.oisd.nl]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : consanferoai-click.pages.dev [url:tif.mini.txt]
+
   WL : contactmonkey.com [url:whitelist-referral.txt]
   BL : contactmonkey.com [url:filter_1.txt]
 
@@ -4920,6 +5229,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : corexsoftware-pro.pages.dev [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : coroarendoria-click.pages.dev [url:tif.mini.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : corporate-organization-main.44477938.workers.dev [url:tif.mini.txt]
 
@@ -4928,6 +5240,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : cortexa-veltrix.pages.dev [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : coruscating-lokum-a3f542.netlify.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : corvusintelligence-digital.pages.dev [url:tif.mini.txt]
@@ -4973,6 +5288,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : creditolibre.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : credolano-click.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : crescercalyron-digital.pages.dev [url:tif.mini.txt]
@@ -10665,6 +10983,15 @@
   WL : *.cloudfront.net [static]  covers subdomain
   BL : daowli5ih5tw2.cloudfront.net [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dappmainnet.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dappmetro.pages.dev [url:domains.txt]
+
+  WL : *.github.io [static]  covers subdomain
+  BL : dappstool.github.io [url:domains.txt]
+
   WL : *.cloudfront.net [static]  covers subdomain
   BL : daq0d0aotgq0f.cloudfront.net [url:filter_1.txt]
 
@@ -10789,13 +11116,25 @@
   BL : daydreamx.info.north-kazakhstan.su.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : dazkari-kavzani-velmari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : dazkelo-mavlori-kervumo-cu.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dazkelo-velzari-cu12.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : dazkelo-zermari-murvuko-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : dazkumo-rulzari-kavlori-cu.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dazmero-kavzuko-veldari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dazmero-kervzani-velzuko.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : dazmero-velzuko-mavkari.pages.dev [url:domains.txt]
@@ -10819,10 +11158,16 @@
   BL : dazvani-mavkari-zermuko.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : dazvani-mavlori-kervdelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : dazvori-mavzelo-cu12.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : dazvori-velmari-kervzelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dazvuko-mavlori-kavmero.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : dazvuko-velkari-mavzori.pages.dev [url:domains.txt]
@@ -10880,6 +11225,9 @@
 
   WL : *.cloudfront.net [static]  covers subdomain
   BL : dbyxtcim1rhba.cloudfront.net [url:small.oisd.nl]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : dc-fza3xlzx.ar-a80.workers.dev [url:domains.txt]
 
   WL : *.cloudfront.net [static]  covers subdomain
   BL : dc08i221b0n8a.cloudfront.net [url:small.oisd.nl]
@@ -10976,9 +11324,6 @@
 
   WL : *.cloudfront.net [static]  covers subdomain
   BL : dea9webxhb7gu.cloudfront.net [url:small.oisd.nl]
-
-  WL : *.pages.dev [static]  covers subdomain
-  BL : dealhunt-tw.pages.dev [url:domains.txt]
 
   WL : *.cloudfront.net [static]  covers subdomain
   BL : debojuagug1sf.cloudfront.net [url:small.oisd.nl]
@@ -11150,6 +11495,9 @@
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : dfgdfgr.info.north-kazakhstan.su.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dfgdh1.pages.dev [url:domains.txt]
 
   WL : *.cloudfront.net [static]  covers subdomain
   BL : dfh48z16zqvm6.cloudfront.net [url:small.oisd.nl]
@@ -11366,6 +11714,9 @@
 
   WL : *.cloudfront.net [static]  covers subdomain
   BL : dilvyi2h98h1q.cloudfront.net [url:small.oisd.nl]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dinamicaprolexis-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.cloudfront.net [static]  covers subdomain
   BL : diqftdf1fp8u.cloudfront.net [url:small.oisd.nl]
@@ -11830,6 +12181,9 @@
   BL : doo9gpa5xdov2.cloudfront.net [url:small.oisd.nl]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : doors-roblox-board-game.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : dorkani-mavzari-cu12.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -11842,6 +12196,12 @@
   BL : dorkari-kavzumo-mavlori-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : dorkari-velzuko-zermani.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dorkari-zulmero-mavzuko.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : dorkavi-velzani-mavkulo-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -11849,6 +12209,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : dorkelo-zermuko-cu12.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dorkumo-mavluko-zavzani.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : dorkumo-rulvani-cu12.pages.dev [url:domains.txt]
@@ -11995,7 +12358,13 @@
   BL : dragonmasteriskool.vercel.app [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : dravemi-kxt-farqumi-r3t8fw25.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : dravemi-kxt-felquna-c9x3dp76.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dravuni-kxt-zervani-c8x3hk25.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : draxenvaro-pro.pages.dev [url:tif.mini.txt]
@@ -12040,7 +12409,7 @@
   BL : drn4o8legymxe.cloudfront.net [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.pages.dev [static]  covers subdomain
-  BL : dropbox-signup.pages.dev [url:domains.txt]
+  BL : dropapprove.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : drqizq79acwb026xmwjv.s3.eu-west-1.amazonaws.com [url:tif.mini.txt]
@@ -12270,6 +12639,9 @@
   WL : *.cloudfront.net [static]  covers subdomain
   BL : dvpeoffmbo3nv.cloudfront.net [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dvr-paypal-free-0626.pages.dev [url:domains.txt]
+
   WL : *.cloudfront.net [static]  covers subdomain
   BL : dvv009j588zal.cloudfront.net [url:small.oisd.nl]
 
@@ -12393,6 +12765,9 @@
   WL : *.cloudfront.net [static]  covers subdomain
   BL : dymwsh1c2kslr.cloudfront.net [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : dynad-61d-vogv-0wd69-12122026-aa.pages.dev [url:domains.txt]
+
   WL : *.netlify.app [static]  covers subdomain
   BL : dynamic-yeot-cfe7fa.netlify.app [url:domains.txt]
 
@@ -12491,6 +12866,9 @@
 
   WL : eacdn.com [url:whitelist-referral.txt]
   BL : eacdn.com [url:filter_1.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : earnest-valkyrie-85f450.netlify.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : earniverse-mvp.vercel.app [url:abuse.ch-threatfox-hostfile.txt]
@@ -12636,8 +13014,14 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : emberos.pages.dev [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : emergency-response-vehicles-roblox.pages.dev [url:domains.txt]
+
   WL : emjcd.com [url:whitelist-referral.txt]
   BL : emjcd.com [url:serverlist.php?hostformat=hosts&showintro=0&mimetype=plainte]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : emlhr-af9-429o-6dl8j-07122026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : empirepeakpro-xyz.pages.dev [url:tif.mini.txt]
@@ -12653,6 +13037,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : empty-night-e158.lacybrink557680gw6zztrq.workers.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : en-bitsofgold.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : en-usa-phantomus.pages.dev [url:domains.txt]
@@ -12710,6 +13097,9 @@
 
   WL : *.europa.eu [static]  covers subdomain
   BL : epwa.europarl.europa.eu [url:filter_1.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : equilibrefinance-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : equiloomprosoft-com.pages.dev [url:tif.mini.txt]
@@ -12855,6 +13245,9 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : ew-uniswap.vercel.app [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : ewe3-12.pages.dev [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : ewrthyyhjterrxftyuhujtdr-6-udthvb-6-beta.vercel.app [url:doh-vpn-proxy-bypass.txt]
 
@@ -12869,6 +13262,12 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : exodus-wallet-eng.pages.dev [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : exodusextensioncom.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : exodusweb-3.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : exoduswewallettt.pages.dev [url:tif.mini.txt]
@@ -12898,7 +13297,13 @@
   BL : f65f92dc-28ab-4274-8d71-f77a2bd0f786.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : facebook-3ut.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : facebook-help-support.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : facebook-report.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : facebook-seven-lovat.vercel.app [url:domains.txt]
@@ -12985,13 +13390,28 @@
   BL : fb-login-acccount-center-changepass-help-zvsz.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : fb-marketplace-8105858659.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : fb-review-acc-id-10142883.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : fb-review-acc-id-10142884.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : fb-review-acc-id-10142887.pages.dev [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : fb-votlo-darlowo.netlify.app [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : fb10076534676569-52d3e4zhwqyulgb33ugdot.vercel.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : fbhelppage-businesscenter.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : fbhelppage-businessmanager.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : fbsupportonlinenumber.pages.dev [url:domains.txt]
@@ -13059,6 +13479,9 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : fgfd-nine.vercel.app [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : fgtfp-gsw-b294-w2mv9-15122026-aa.pages.dev [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : fhfhgfh.vercel.app [url:doh-vpn-proxy-bypass.txt]
 
@@ -13082,6 +13505,9 @@
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : fimkayandisuck.info.north-kazakhstan.su.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : finance-ledger-aff.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : financeforum-click.pages.dev [url:tif.mini.txt]
@@ -13144,7 +13570,13 @@
   BL : flat-term-e051.bjigtnavuqhlaei.workers.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : fleet-ledger.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : flex7-1ai-engine-com.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : flex7-1ai-site.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : flexosamine-digital.pages.dev [url:tif.mini.txt]
@@ -13205,6 +13637,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : forcagainflux-pro-cyou.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : ford-bens.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : formworks57.notificationuser01.workers.dev [url:tif.mini.txt]
@@ -13277,6 +13712,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : free-5-paypal.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : free-regist-with-whatsapp.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : free-url.vercel.app [url:tif.mini.txt]
@@ -13420,6 +13858,9 @@
   BL : g4j0k-mjc-tk6j-ewfl0-12-10-2026-hh.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : g9bkslu-666125225-rwxjvhvpv-tbi7pv9.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : gagajichang.pages.dev [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -13527,11 +13968,11 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : get-info.pages.dev [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.vercel.app [static]  covers subdomain
+  BL : get-ledger.vercel.app [url:domains.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : getlantern.org.s3-website-us-east-1.amazonaws.com [url:doh-vpn-proxy-bypass.txt]
-
-  WL : *.pages.dev [static]  covers subdomain
-  BL : geylang-city.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : gg1s.vercel.app [url:tif.mini.txt]
@@ -13608,11 +14049,17 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : glumoroysddc-84476958-tqclbtziz-dpqlekk.pages.dev [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : glurvextopin-click.pages.dev [url:tif.mini.txt]
+
   WL : *.netlify.app [static]  covers subdomain
   BL : gmail-support.netlify.app [url:domains.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : gmkayandisuck.info.north-kazakhstan.su.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : gnb-promociones.vercel.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : gnej9-dc4-sqwp-4xhdp-12122026-aa.pages.dev [url:domains.txt]
@@ -13634,6 +14081,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : gold-biits-isrl.pages.dev [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : golden-bonbon-ca9036.netlify.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : goldspirecylor-system-com.pages.dev [url:tif.mini.txt]
@@ -13738,6 +14188,9 @@
   BL : graffiti-tags.apple.com [url:small.oisd.nl]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : gramvantaai-click.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : grandpeak-talix-software-com.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -13798,6 +14251,9 @@
   BL : gtag.club.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : gtr4eg45yh65ug456y65.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : gtr4g45ygh65yh534r.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -13847,6 +14303,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : h8q.vercel.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : hairstyling-games-on-roblox.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : halaltrade-ai-com.pages.dev [url:tif.mini.txt]
@@ -13998,9 +14457,6 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : ho916hh3menuj8q2on.pages.dev [url:abuse.ch-threatfox-hostfile.txt]
 
-  WL : *.pages.dev [static]  covers subdomain
-  BL : hobeca-brand-hub.pages.dev [url:domains.txt]
-
   WL : *.b-cdn.net [static]  covers subdomain
   BL : hoerenjs.b-cdn.net [url:small.oisd.nl]
 
@@ -14012,6 +14468,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : holy-sea-bc47.obkykrohbilnmsx.workers.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : home-alone-roblox-horror.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : home-io-trazr.pages.dev [url:domains.txt]
@@ -14042,6 +14501,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : horizontacapitaltech-com.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : horocopovuap.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : horse-game-roblox-devlog.pages.dev [url:domains.txt]
@@ -14081,6 +14543,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : husband.wiwgf.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : hutchisongpt-shop.pages.dev [url:tif.mini.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : hv8wepb0osdhqel0znc3.s3.eu-west-1.amazonaws.com [url:tif.mini.txt]
@@ -14341,6 +14806,9 @@
   BL : inpota.vercel.app [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
+  BL : instaclone-seven-ashen.vercel.app [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
   BL : instagram-2-0-chibokaxavier.vercel.app [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -14461,6 +14929,9 @@
   BL : intg.snapchat.com [url:small.oisd.nl]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : inventory-roblox-studio-giveaway.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : invertexfinevox-sbs.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -14489,6 +14960,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : invitation-on-docum-review.vercel.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : io-trust-tols.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : io.sqeven.workers.dev [url:doh-vpn-proxy-bypass.txt]
@@ -14553,6 +15027,9 @@
   WL : *.cloudflare.net [static]  covers subdomain
   BL : is-a-fag.lol.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : is-roblox-game-development-hard.pages.dev [url:domains.txt]
+
   WL : *.netlify.app [static]  covers subdomain
   BL : isuckedthetipofiteverybodyknows.netlify.app [url:doh-vpn-proxy-bypass.txt]
 
@@ -14567,6 +15044,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : it6j9-vhg-n07n-rni9q-23-09-2026-hh.pages.dev [url:tif.mini.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : itauuruguay.netlify.app [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : item.ikevbhm-gitch.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
@@ -14676,6 +15156,12 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : jn3cdjkapruvabqpfrvjslecoh.john-miller1only.workers.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : jnp-abeji5-jih-ievzff-tubyj.pages.dev [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : jnpc48m-h10m.vercel.app [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : job-application-candidate04.vercel.app [url:tif.mini.txt]
 
@@ -14701,6 +15187,12 @@
   BL : joinherespecifically18.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : joinmewhatsapp-d6s.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : joinmywhatsaapprivatsx01.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : joint-my-whatsapp.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -14708,6 +15200,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : joinwhatsappx.pages.dev [url:domains.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : jolly-bird-41e6.haney53579shelley-f82.workers.dev [url:tif.mini.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : jolly-wildflower-c876.gregoriobennett6325om4.workers.dev [url:tif.mini.txt]
@@ -14725,6 +15220,9 @@
   BL : jrdnmath.global.ssl.fastly.net [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : js2d4-tt9-a75x-d0wsd-12122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : jscdnweb.pages.dev [url:small.oisd.nl]
 
   WL : *.vercel.app [static]  covers subdomain
@@ -14735,6 +15233,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : jultrevoxin-shop.pages.dev [url:tif.mini.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : jumper-airdrop-checker.netlify.app [url:domains.txt]
 
   WL : *.wordpress.com [static]  covers subdomain
   BL : jusmynote.wordpress.com [url:nsfw.txt]
@@ -14767,10 +15268,16 @@
   BL : k-vpn.vercel.app [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : k40p6-o1q-qmur-60mva-12122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : k80hj4-vh0ue4-aiw7-sma-v7l.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : k8stz3zcq3wsjf1mnrim.s3.eu-west-1.amazonaws.com [url:tif.mini.txt]
+
+  WL : *.amazonaws.com [static]  covers subdomain
+  BL : kafkasharedcluste.3950uf.c1.kafka-beta.us-east-1.amazonaws.com [url:domains.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : kahoot.mom.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
@@ -14803,6 +15310,9 @@
   BL : katoen-invest-pro.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : kavdari-mavzelo-velzuko.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : kavdari-rulvori-cu12.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -14818,6 +15328,9 @@
   BL : kavdelo-velzari-rulzuko.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : kavdelo-zavmero-rulmuko.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : kavdelo-zulzari-cu12.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -14830,10 +15343,19 @@
   BL : kavkori-dazlani-cu12.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : kavlori-dazmero-zulvani.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : kavlori-murzuko-dazvani-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : kavlori-zavdelo-rulmari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : kavluko-zavdari-rulvori.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : kavmari-zermuko-mavdelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : kavmelo-mavzari-velruko-cu.pages.dev [url:domains.txt]
@@ -14848,10 +15370,22 @@
   BL : kavzani-dorkelo-zavmori.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : kavzari-dazvuko-mavlori.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : kavzari-zulvani-cu12.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : kavzari-zulvani-kervdelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : kavzelo-dorkumo-zulvori.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : kavzori-velkari-mavdelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : kavzuko-dorkelo-zermari.pages.dev [url:domains.txt]
 
   WL : *.fastly.net [static]  covers subdomain
   BL : kazwire.global.ssl.fastly.net [url:doh-vpn-proxy-bypass.txt]
@@ -14872,6 +15406,9 @@
   BL : keen-truffle-a8f043.netlify.app [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : kelddigitholmapp-com.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : keldumo-zavkari-rulmelo-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -14887,6 +15424,9 @@
   BL : kelzaro-vemluko-davmori.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : kervdori-mavluko-zulzelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : kervelo-zulmero-mavdumo-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -14899,10 +15439,16 @@
   BL : kervlori-zorkumo-rulzelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : kervlori-zulvani-dazmero.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : kervluko-veldari-mavzelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : kervmari-rulvuko-dazlori.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : kervmari-zorkelo-zavzani.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : kervmari-zulvuko-dazlori.pages.dev [url:domains.txt]
@@ -14917,7 +15463,16 @@
   BL : kervuko-ravzari-dazmelo-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : kervzelo-dorkumo-mavzani.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : kervzelo-mavdari-zorkumo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : kervzelo-ruldari-kavmuko.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : kervzelo-zavlori-velmari.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : kervzelo-zavmari-dazvuko.pages.dev [url:domains.txt]
@@ -14940,9 +15495,6 @@
   WL : *.b-cdn.net [static]  covers subdomain
   BL : kikijapl.b-cdn.net [url:tif.mini.txt]
 
-  WL : *.pages.dev [static]  covers subdomain
-  BL : king-buildings-granite-shoals-preview.pages.dev [url:domains.txt]
-
   WL : *.railway.app [static]  covers subdomain
   BL : kiwi.railway.app [url:small.oisd.nl]
 
@@ -14963,6 +15515,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : klendixio-app-pro.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : klg37-k2r-66tk-ztuu6-12122026-aa.pages.dev [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : kol72832-58d2f9.netlify.app [url:tif.mini.txt]
@@ -15048,6 +15603,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : kyrol-ambien-system-com.pages.dev [url:tif.mini.txt]
 
+  WL : *.workers.dev [static]  covers subdomain
+  BL : kz151084.workers.dev [url:domains.txt]
+
   WL : *.ovhcloud.com [static]  covers subdomain
   BL : l.ca.ovhcloud.com [url:serverlist.php?hostformat=hosts&showintro=0&mimetype=plainte]
 
@@ -15106,6 +15664,9 @@
   BL : ldgre-lives-en.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : learn-chrome-mask-io-en-us.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : learn-to-code-roblox-games-free.pages.dev [url:domains.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
@@ -15121,7 +15682,13 @@
   BL : ledger-black-glass-preview.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : ledger-io-app.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : ledger-start-download.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : ledger-xelion.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : legacy-bitfundextech-pro.pages.dev [url:tif.mini.txt]
@@ -15312,6 +15879,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : logiclotemax200-click.pages.dev [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : login-client5.pages.dev [url:domains.txt]
+
   WL : *.netlify.app [static]  covers subdomain
   BL : login-serwis.netlify.app [url:tif.mini.txt]
 
@@ -15343,6 +15913,9 @@
   BL : logs.netflix.com [url:small.oisd.nl]
 
   WL : *.vercel.app [static]  covers subdomain
+  BL : lojadomecanicoofertas.vercel.app [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
   BL : lojfibmecani.vercel.app [url:domains.txt]
 
   WL : *.b-cdn.net [static]  covers subdomain
@@ -15362,6 +15935,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : lorenterendor-click.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : lorveta-kxt-farqumi-p3t1hk94.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : lorzavi-kxt-zemveta-r4t6hk38.pages.dev [url:domains.txt]
@@ -15415,6 +15991,9 @@
   BL : lssmag.github.io [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : lty47-owx-wc9s-u03k1-29-09-2026-hh.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : lucidoinviora-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -15446,6 +16025,9 @@
 
   WL : *.wordpress.com [static]  covers subdomain
   BL : lunaluuvz.wordpress.com [url:nsfw.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : lunaskarbtin-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : luntrapaycore-club.pages.dev [url:tif.mini.txt]
@@ -15504,6 +16086,9 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : m7tk8nzjlcigjokcvyquhbpm8rrsxza35-h15.vercel.app [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : m8k-osrqp-1sas-reqsp-a99fh.pages.dev [url:domains.txt]
+
   WL : *.netlify.app [static]  covers subdomain
   BL : mabanquebnpparibassa.netlify.app [url:tif.mini.txt]
 
@@ -15513,17 +16098,29 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : machine.ncsgo.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.azurefd.net [static]  covers subdomain
+  BL : macrojawesomex3-gaezh3gcfcafcub7.z03.azurefd.net [url:domains.txt]
+
   WL : *.amazon.com [static]  covers subdomain
   BL : mads-fe.amazon.com [url:small.oisd.nl]
 
   WL : *.amazon.com [static]  covers subdomain
   BL : mads.amazon.com [url:small.oisd.nl]
 
+  WL : *.netlify.app [static]  covers subdomain
+  BL : maga-hosting2026.netlify.app [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : magazineluizabr.netlify.app [url:domains.txt]
+
   WL : *.pages.dev [static]  covers subdomain
   BL : magicactors-paypal-live-test-20261017.pages.dev [url:domains.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : magical-beignet-f52a4b.netlify.app [url:tif.mini.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : maharani98.vercel.app [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : mahwish-aimimage-com-s-account.workers.dev [url:tif.mini.txt]
@@ -15563,6 +16160,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : marfuro-mpt-vuqzani-r5x6me93.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mario-party-games-in-roblox.pages.dev [url:domains.txt]
 
   WL : *.dropbox.com [static]  covers subdomain
   BL : marketing.dropbox.com [url:small.oisd.nl]
@@ -15634,6 +16234,9 @@
   BL : mavdari-kervlani-zavmero.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : mavdari-rulzuko-kavzelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : mavdari-rulzuko-kelmoro-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -15641,6 +16244,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : mavdari-zermuko-kavzelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mavdelo-kervmari-zulzani.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : mavdelo-zavkari-kervzuko.pages.dev [url:domains.txt]
@@ -15658,16 +16264,34 @@
   BL : mavfeni-mpt-zulqaro-r7x5me81.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : mavkari-kervdelo-zavzuko.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mavkari-kervdelo-zulvori.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : mavkari-velzani-kervmuko.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : mavkelo-ravzani-dorkumo-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : mavkelo-ruldari-zavzuko.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mavkelo-velzuko-kervdari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mavkelo-zavdari-cu12.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : mavkori-rulvani-kervzelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : mavkumo-zermari-velzelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mavlani-rulzori-cu12.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : mavlori-dazkelo-rulmero-cu.pages.dev [url:domains.txt]
@@ -15688,6 +16312,9 @@
   BL : mavluko-zulvori-rulmari.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : mavzani-dazmero-kervluko.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : mavzani-kelmuko-velruko-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -15700,10 +16327,19 @@
   BL : mavzari-kervzani-dorkelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : mavzari-rulvoko-zelkavi.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : mavzelo-rulvori-zorkari.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : mavzelo-rulzari-kavdori.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mavzuko-kavdelo-zermari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mavzuko-velnari-kavdoro.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : mavzuko-zermelo-dazkari.pages.dev [url:domains.txt]
@@ -15754,6 +16390,9 @@
   BL : menxa-pelro-biz-kortin-ralvik-sp8ct12.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : mervani-kxt-qelmora-a7x3hq85-11o.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : merveta-kxt-qorqula-c2x5hp89.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
@@ -15775,13 +16414,46 @@
   BL : meta-corridor.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : meta-crivon.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : meta-jorlo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : meta-kyrel.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : meta-nova-9hp.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : meta-support-business-centers.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : meta-support-bussiness.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : meta-support-signupid.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : metablocks-world.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : metabusinessaccountcenter.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : metahelpcenter.pages.dev [url:domains.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : metamask-docs-git-dependabot-npmandya-5f7441-consensys-ddffed67.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : metamask-for-you-demo.pages.dev [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : metamask-key.netlify.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : metamask-survey-en.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : metamax1.thuylienthu20.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
@@ -15791,9 +16463,6 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : metasupportcenter.pages.dev [url:domains.txt]
-
-  WL : *.workers.dev [static]  covers subdomain
-  BL : meteor-acoustic-698.workers.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : metoretonoris.vercel.app [url:tif.mini.txt]
@@ -15827,6 +16496,9 @@
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : mexi.rest.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : mftl-88778999.sihu-utensky-irobs.workers.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : mhca63267-h24.vercel.app [url:tif.mini.txt]
@@ -15891,6 +16563,9 @@
   WL : *.b-cdn.net [static]  covers subdomain
   BL : mlst-static.b-cdn.net [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mm-false-positive-portal.pages.dev [url:domains.txt]
+
   WL : *.b-cdn.net [static]  covers subdomain
   BL : mm-onb-kamil-fcb317eb.b-cdn.net [url:tif.mini.txt]
 
@@ -15900,17 +16575,11 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : moa-444.pages.dev [url:tif.mini.txt]
 
-  WL : *.pages.dev [static]  covers subdomain
-  BL : mobelfuni.pages.dev [url:domains.txt]
-
   WL : *.amazonaws.com [static]  covers subdomain
   BL : mobileanalytics.*.amazonaws.com [url:filter_1.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : mobileanalytics.us-east-1.amazonaws.com [url:serverlist.php?hostformat=hosts&showintro=0&mimetype=plainte]
-
-  WL : *.workers.dev [static]  covers subdomain
-  BL : mobla8051.workers.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : mobywatel-300.vercel.app [url:tif.mini.txt]
@@ -15933,6 +16602,9 @@
   WL : *.netlify.app [static]  covers subdomain
   BL : monitoring-poczta.netlify.app [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : monstercleaningputney-com.pages.dev [url:domains.txt]
+
   WL : *.netlify.app [static]  covers subdomain
   BL : moonlit-phoenix-8039b7.netlify.app [url:domains.txt]
 
@@ -15946,6 +16618,9 @@
   BL : morning-base-312d.walkertatyana471wxb1-1b2.workers.dev [url:tif.mini.txt]
 
   WL : *.workers.dev [static]  covers subdomain
+  BL : morning-hall-858e.hattiebuddyfyp68167j7.workers.dev [url:tif.mini.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
   BL : morning-wood-7030.s2119827.workers.dev [url:tif.mini.txt]
 
   WL : *.imgur.com [static]  covers subdomain
@@ -15954,14 +16629,14 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : mparivahann-app.pages.dev [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mpg2p-gxl-39sn-wxaqq-15122026-aa.pages.dev [url:domains.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : mq1hcblb3k.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : mqkqwy1z.baylib.top.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
-
-  WL : *.pages.dev [static]  covers subdomain
-  BL : mrbeanboom41rtn.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : mrqxb71dran-byktp55lpw-5g7e2d-kp294m.pages.dev [url:tif.mini.txt]
@@ -16012,6 +16687,9 @@
   BL : muet-confessions.eastasia.cloudapp.azure.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : multiple-roblox-game.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : murvani-kelmoro-zavkelo-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -16026,6 +16704,9 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : mute-forest-909a.barbarabrownalux25669.workers.dev [url:tif.mini.txt]
 
+  WL : *.workers.dev [static]  covers subdomain
+  BL : muzya1alo-mnduioa167zamcl-11.a-reynoldsdawn18.workers.dev [url:tif.mini.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : mvchallenges.s3-website-eu-west-1.amazonaws.com [url:small.oisd.nl]
 
@@ -16034,6 +16715,18 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : my-developer-portfolio.pages.dev [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : my1whatsappnumber.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : my2whatsappsex.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : my3whatsapp-number.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : mycw6-asb-614m-2dabo-02122026-aa.pages.dev [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : mydogdied.vercel.app [url:doh-vpn-proxy-bypass.txt]
@@ -16054,7 +16747,7 @@
   BL : mythdev.b-cdn.net [url:small.oisd.nl]
 
   WL : *.vercel.app [static]  covers subdomain
-  BL : mythical-checking.vercel.app [url:domains.txt]
+  BL : mythical-checking.vercel.app [url:abuse.ch-threatfox-hostfile.txt]
 
   WL : *.supabase.co [static]  covers subdomain
   BL : mzghdnikguesdamuxjbm.supabase.co [url:domains.txt]
@@ -16073,6 +16766,9 @@
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : n8z7zwivjg.execute-api.us-east-1.amazonaws.com [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : name-01.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : nameless-grass-943c.lempityra431bum2-626.workers.dev [url:tif.mini.txt]
@@ -16159,6 +16855,9 @@
   BL : neronix-profit-360soft-com.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : nervuqi-kxt-felquro-a7x1fq63.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : net16ct-zur-biz-femi-kato.pages.dev [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
@@ -16193,6 +16892,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : netflix-clone-three-blond.vercel.app [url:tif.mini.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : netflix-clone-website-iota.vercel.app [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : netflix-clown-blush.vercel.app [url:tif.mini.txt]
@@ -16233,6 +16935,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : new-adtest.pages.dev [url:filter_1.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : new-nfts.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : new-sh-3.newshared-access.workers.dev [url:tif.mini.txt]
 
@@ -16241,6 +16946,9 @@
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : newevusd.s3.ap-northeast-3.amazonaws.com [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : newinters.pages.dev [url:domains.txt]
 
   WL : *.apple.com [static]  covers subdomain
   BL : news-app-events.apple.com [url:small.oisd.nl]
@@ -16256,6 +16964,9 @@
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : newupdate574573674.s3.us-east-2.amazonaws.com [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : newworldgpt-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : newww-sooty.vercel.app [url:tif.mini.txt]
@@ -16277,6 +16988,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : nexork-shop.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : nexorkai-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : nexquant-pro.pages.dev [url:tif.mini.txt]
@@ -16360,6 +17074,9 @@
   BL : noburufintaru-live.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : nodedekent.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : nodeplexvalutara-pro-com.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -16425,6 +17142,9 @@
   WL : *.github.io [static]  covers subdomain
   BL : notificacionesfiscalescol.github.io [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.workers.dev [static]  covers subdomain
+  BL : notifications-lucky-cake-5a4d.fresfst.workers.dev [url:domains.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : nouvelobs.s3-website-eu-west-1.amazonaws.com [url:small.oisd.nl]
 
@@ -16447,10 +17167,16 @@
   BL : nranm-lxo-3sdi-58vf9-12122026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : nreqomd-8uxap2jxq5-c2f087r-jlebs16y.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : ns207-k8qdcv-rsj74-10fd-fl91i.pages.dev [url:domains.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : nsd160.org.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : nu-seleccionado.vercel.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : nucleo-fintralis-pro.pages.dev [url:tif.mini.txt]
@@ -16472,6 +17198,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : nyxariontundravorn-digital.pages.dev [url:tif.mini.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
+  BL : nz-free-fire-panel.vercel.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : o0xh0-knj-958g-ndds0-21-11-2026-aa.pages.dev [url:domains.txt]
@@ -16586,6 +17315,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : ominaxcore72-digital.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : omniclaim.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : onboard-5df42f98.beate-bondorfer.workers.dev [url:tif.mini.txt]
@@ -16711,6 +17443,9 @@
   BL : p0vh6-68k-6pxc-1jnd3-12122026-aa.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
+  BL : p2jmz.vercel.app [url:tif.mini.txt]
+
+  WL : *.vercel.app [static]  covers subdomain
   BL : p2jqw.vercel.app [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
@@ -16791,6 +17526,9 @@
   WL : *.amazonaws.com [static]  covers subdomain
   BL : pandoramain-1794008345.us-west-2.elb.amazonaws.com [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paonelsoftware-com.pages.dev [url:tif.mini.txt]
+
   WL : *.b-cdn.net [static]  covers subdomain
   BL : papapoctgza.b-cdn.net [url:tif.mini.txt]
 
@@ -16828,10 +17566,22 @@
   BL : pay-pal-onsupport1.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : pay-pals-helps-number.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : payone-uk.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paypal-1xg.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : paypal-alex-chat.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : paypal-apoko2022.workers.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paypal-authentication.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : paypal-demo.pages.dev [url:domains.txt]
@@ -16846,10 +17596,19 @@
   BL : paypal-signin.netlify.app [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : paypal-ua12mgv0v0wushg.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : paypal24x7-helpdesk-support.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : paypal54336.workers.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paypalgiftcardfree1.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paypalgiftcardfree2.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : paypalhelponcall.pages.dev [url:domains.txt]
@@ -16858,7 +17617,13 @@
   BL : paypalmerosa047.workers.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : paypalreward.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : paypalsonlinesupportcall.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : paypalsupportnumbernow.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : paypaypaly.workers.dev [url:tif.mini.txt]
@@ -16902,14 +17667,14 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : perdium-aegion-uniswap-clone-7b5921.pages.dev [url:domains.txt]
 
-  WL : *.workers.dev [static]  covers subdomain
-  BL : periodic-spark.workers.dev [url:domains.txt]
-
   WL : *.amazonaws.com [static]  covers subdomain
   BL : perm-check-1779499979-557cf67fef.s3-website.ap-south-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : perm-check-1779500310-e5d6e47cbb.s3-website.us-west-1.amazonaws.com [url:tif.mini.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : permutation-reflection-b7c3.s3326.workers.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : pet.ncsgo.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
@@ -17004,6 +17769,9 @@
   WL : *.amazonaws.com [static]  covers subdomain
   BL : pixzku9mls6ixqe6-brh.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : pizplrszz-mgjvvxiiwm-93129092-7992129.pages.dev [url:domains.txt]
+
   WL : *.cloudflare.net [static]  covers subdomain
   BL : pizza.frogiee.one.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
 
@@ -17012,6 +17780,9 @@
 
   WL : pjtra.com [url:whitelist-referral.txt]
   BL : pjtra.com [url:filter_1.txt]
+
+  WL : *.github.io [static]  covers subdomain
+  BL : pjvibes.github.io [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : pknorlen-shop.pages.dev [url:tif.mini.txt]
@@ -17268,6 +18039,9 @@
   WL : *.github.io [static]  covers subdomain
   BL : powervpn.github.io [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : pp-usage-report-cp.pages.dev [url:domains.txt]
+
   WL : ppcprotect.com [url:whitelist-referral.txt]
   BL : ppcprotect.com [url:filter_1.txt]
 
@@ -17307,9 +18081,6 @@
   WL : *.wordpress.com [static]  covers subdomain
   BL : prettycelebrities.wordpress.com [url:nsfw.txt]
 
-  WL : *.pages.dev [static]  covers subdomain
-  BL : preview-watkins.pages.dev [url:domains.txt]
-
   WL : *.amazonaws.com [static]  covers subdomain
   BL : previewdocs061026000sharedcscloud.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
 
@@ -17339,6 +18110,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : private-sex-whatsapp.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : private-whatsapp-for-sex.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : privateinternetaccess-storage.s3.amazonaws.com [url:doh-vpn-proxy-bypass.txt]
@@ -17402,6 +18176,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : promptmanerixcap-digital.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : prompttool.pages.dev [url:domains.txt]
 
   WL : propelbon.com [url:whitelist-referral.txt]
   BL : propelbon.com [url:filter_1.txt]
@@ -17490,6 +18267,9 @@
   WL : *.netflix.com [static]  covers subdomain
   BL : pulse.perfmetrics.netflix.com [url:small.oisd.nl]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : pulsrendwal-click.pages.dev [url:tif.mini.txt]
+
   WL : *.netlify.app [static]  covers subdomain
   BL : pumpfunstreaming.netlify.app [url:domains.txt]
 
@@ -17507,6 +18287,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : purecrest-ulrix-solution-com.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : purgesappsserver.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : purobitelix-app-com.pages.dev [url:tif.mini.txt]
@@ -17581,6 +18364,9 @@
   BL : qd26qurzoh1g.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : qeemaidtyuhrewyuoweroewuei.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : qelxenmoravath-bravzundrix-plavquorium.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -17621,6 +18407,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : qorvelynezanthorix-digital.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : qorzavi-kxt-zelquna-p7t2hq513.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : qptmx817-6k2w9zn-5j4d3g-vr7216.pages.dev [url:tif.mini.txt]
@@ -17775,6 +18564,9 @@
   WL : *.cloudflare.net [static]  covers subdomain
   BL : radio.ajh.boats.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : rafwf-sff-y5ba-a1gi1-21-11-2026-aa.pages.dev [url:domains.txt]
+
   WL : *.railway.app [static]  covers subdomain
   BL : railway-production-1649.up.railway.app [url:abuse.ch-threatfox-hostfile.txt]
 
@@ -17812,7 +18604,7 @@
   BL : rapyoie-2043.theanvoonkho.workers.dev [url:tif.mini.txt]
 
   WL : *.vercel.app [static]  covers subdomain
-  BL : rareevo-mvp-core.vercel.app [url:domains.txt]
+  BL : rareevo-mvp-core.vercel.app [url:abuse.ch-threatfox-hostfile.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : raspy-breeze-c50d.willflossie51583m4.workers.dev [url:tif.mini.txt]
@@ -17822,9 +18614,6 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : raspy-recipe-71c0.workers.dev [url:doh-vpn-proxy-bypass.txt]
-
-  WL : *.workers.dev [static]  covers subdomain
-  BL : rasslenmzoughii.workers.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : rastuxor-digital.pages.dev [url:tif.mini.txt]
@@ -17858,6 +18647,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : ravkumo-dorkelo-zulzani-cu.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : ravong2008.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : ravquza-nqx-felmori-r7x2hc91.pages.dev [url:tif.mini.txt]
@@ -17897,6 +18689,9 @@
 
   WL : *.fastly.net [static]  covers subdomain
   BL : red.global.ssl.fastly.net [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : redeconnec.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : redmintengine-com.pages.dev [url:tif.mini.txt]
@@ -17956,6 +18751,9 @@
   BL : renditemaschineengine-com.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : repairdrops.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : replyxia-pro.pages.dev [url:tif.mini.txt]
 
   WL : *.opera.com [static]  covers subdomain
@@ -17986,10 +18784,16 @@
   BL : revalidate-credentials-a2d6.s3344.workers.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : revelate.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : revgroxai-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : review-center-response-5ce0.bpnldlwbn.workers.dev [url:tif.mini.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : revolut-payment.lingering-dew-af9a.workers.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : revpropl-shop.pages.dev [url:tif.mini.txt]
@@ -18017,6 +18821,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : ridgetrust-pro.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : rift-ledger.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : right.4b3a91fd1b35ab2d023f5d71713a6c00.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
@@ -18086,6 +18893,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : roblox-games-maker.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : roblox-gift-card-with-paypal.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : roblox-grand-pirates-auto-farm.pages.dev [url:domains.txt]
@@ -18265,6 +19075,9 @@
   BL : rulzani-kavmelo-dazvuko-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : rulzani-kervdelo-cu12.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : rulzani-kervdelo-mavvori.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -18275,6 +19088,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : rulzuko-mavdelo-kavmari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : rulzuko-velmari-kavdelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : rulzuko-velmari-kavzelo.pages.dev [url:domains.txt]
@@ -18293,6 +19109,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : rustenkrestin-shop.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : rwb8m-c1mory-g4wa-h89vr1.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : rweenergyplatform-digital.pages.dev [url:tif.mini.txt]
@@ -18317,6 +19136,9 @@
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : s3-oregon-1.s3-us-west-2.amazonaws.com [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : s3-us-west-005-aeroplan.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : s3amq.s3.us-east-2.amazonaws.com [url:tif.mini.txt]
@@ -18375,9 +19197,6 @@
   WL : *.supabase.co [static]  covers subdomain
   BL : sbqhvxjuynerazmhghwq.supabase.co [url:tif.mini.txt]
 
-  WL : *.azure.com [static]  covers subdomain
-  BL : sbzm0z5van4lcsr.eastus.atlas.cloudapp.azure.com [url:domains.txt]
-
   WL : *.workers.dev [static]  covers subdomain
   BL : scare.zedqo.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
@@ -18398,6 +19217,9 @@
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : science.vincenzodimaro.it.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : scorpioncasinos.pages.dev [url:domains.txt]
 
   WL : *.github.io [static]  covers subdomain
   BL : script-recipt.github.io [url:tif.mini.txt]
@@ -18549,9 +19371,6 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : server-victory5.vercel.app [url:abuse.ch-threatfox-hostfile.txt]
 
-  WL : *.workers.dev [static]  covers subdomain
-  BL : servicepaypal172927.workers.dev [url:domains.txt]
-
   WL : *.netlify.app [static]  covers subdomain
   BL : serwis-auth.netlify.app [url:tif.mini.txt]
 
@@ -18601,9 +19420,6 @@
   BL : sfnsjg-ebvap5-2u5iwo-yudj.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
-  BL : sg-1pb.pages.dev [url:domains.txt]
-
-  WL : *.pages.dev [static]  covers subdomain
   BL : sguartorentione-com.pages.dev [url:tif.mini.txt]
 
   WL : *.github.io [static]  covers subdomain
@@ -18617,6 +19433,9 @@
 
   WL : shareasale.com [url:whitelist-referral.txt]
   BL : shareasale.com [url:serverlist.php?hostformat=hosts&showintro=0&mimetype=plainte]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : shared-live-meeting-review-access-c294.piller-curly-blessed.workers.dev [url:domains.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : shemadefuckingbeans.wtf.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
@@ -18649,10 +19468,16 @@
   BL : shrill-darkness-bfe3.cortneyasha8939dm4.workers.dev [url:tif.mini.txt]
 
   WL : *.workers.dev [static]  covers subdomain
+  BL : shrill-wind-e5c0.titushoustonuseh.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
   BL : shy-bonus-5d3b.qnlitaadwoyahce.workers.dev [url:tif.mini.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : shy-breeze-a12b.edmundzola923udg3.workers.dev [url:tif.mini.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : shy-firefly-6657.purple-band-a5f9.workers.dev [url:tif.mini.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : shy-king-92ba.zedan646s2v5.workers.dev [url:tif.mini.txt]
@@ -18671,6 +19496,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : sign-in-mailbox-edc51f-83c8q77c-d159-4a60f031dfa-b62a.vercel.app [url:tif.mini.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : sign-verify-4144b4f7eb02ca74.pt-7aca3d.workers.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : signalerymax-fin-com.pages.dev [url:tif.mini.txt]
@@ -18736,6 +19564,9 @@
   BL : skrzynka-rozmowy.vercel.app [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : sky-hills-nl-6412.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : skyrafinviox-cfd.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -18743,6 +19574,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : slam.ssybd.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : slideaxid600-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : slidefinlidex-digital.pages.dev [url:tif.mini.txt]
@@ -18773,6 +19607,9 @@
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : smartconsumerguide-r64cz5m3.s3.us-east-2.amazonaws.com [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : smartdapptradxx.pages.dev [url:domains.txt]
 
   WL : *.microsoft.com [static]  covers subdomain
   BL : smetric.ads.microsoft.com [url:filter_1.txt]
@@ -18888,6 +19725,9 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : solid.mwbwu.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : solidariteitwelvaart-digital.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : solitary-grass-e6f8.patriciahernandez18060500.workers.dev [url:tif.mini.txt]
 
@@ -18925,6 +19765,9 @@
   BL : sp-wukong-tracker.b-cdn.net [url:small.oisd.nl]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : sp10ct10-henlak-biz-zumari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : sp10ct10-nurlek-biz-qavemi-zavra.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -18959,6 +19802,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : sp20ct-sarnix-biz-kelqom-vorlek.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp20ct10-korviro-biz-lenamu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : sp20ct10-toveka-biz-rilumo.pages.dev [url:domains.txt]
@@ -19006,10 +19852,19 @@
   BL : sp23ct-nemik-biz-zavun-pelor.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : sp23ct-qavik-biz-morun-pelef.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp23ct-qavik-biz-pelor-zunem.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : sp23ct-zorik-biz-lunel-pavem.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : sp23ct-zunav-biz-rimek-pelur.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp24ct-funi-biz-zelok-maro.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : sp24ct-kura-biz-rulen-zati.pages.dev [url:domains.txt]
@@ -19021,7 +19876,37 @@
   BL : sp24ct-nuki-biz-vekra-fazi.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : sp24ct-zavi-biz-kelor-muna.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp24ct-zura-biz-vulen-meki.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-kalven-biz-zunori-mareku.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-kavemi-biz-zorelu-munak.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-kumari-biz-zaleko-vunem.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-mavaku-biz-ranori-zelun.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-qaneko-biz-muravi-zelun.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-qelumi-biz-ravena-dokur.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : sp25ct-ravelo-biz-kunari-velto.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-rumelo-biz-zanika-kelut.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-taleku-biz-moravi-zenul.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : sp25ct-tanuri-biz-melavo-zunek.pages.dev [url:domains.txt]
@@ -19030,7 +19915,16 @@
   BL : sp25ct-toreka-biz-nalumi-vazro.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-vemaku-biz-ruleni-zador.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : sp25ct-zalori-biz-kunema-tevur.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-zeloru-biz-mavik-duren.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp25ct-zuleni-biz-ravaku-temor.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : sp25ct-zunelo-biz-ravumi-katek.pages.dev [url:domains.txt]
@@ -19063,6 +19957,9 @@
   BL : sp5ct12-dazvumo-biz.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : sp5ct12-kavmero-biz.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : sp5ct12-kormelo-biz-1pv.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -19073,6 +19970,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : sp5ct12-murkavi-biz-5x7.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : sp5ct12-murkelo-biz-5ny.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : sp5ct12-varklori-biz.pages.dev [url:domains.txt]
@@ -19158,6 +20058,12 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : sqg-nf9a4.mckennaeleanor69537.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : squad-like-roblox-games.pages.dev [url:domains.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : square-king-e335.mathildegregorio486t5b2-499.workers.dev [url:tif.mini.txt]
+
   WL : *.azure.com [static]  covers subdomain
   BL : sradg.eastus.cloudapp.azure.com [url:doh-vpn-proxy-bypass.txt]
 
@@ -19178,6 +20084,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : stablevaultix-pro.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : staerkwaekstelsasoft-com.pages.dev [url:tif.mini.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : staging.partedu.club.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
@@ -19353,6 +20262,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : striluxon-shop.pages.dev [url:tif.mini.txt]
 
+  WL : *.workers.dev [static]  covers subdomain
+  BL : stripe-billing.sukunau.workers.dev [url:domains.txt]
+
   WL : *.pages.dev [static]  covers subdomain
   BL : strombitpuls-com.pages.dev [url:tif.mini.txt]
 
@@ -19397,6 +20309,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : summer-band-6669.michaeljonesnpfi46132.workers.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : summer-harvest-fruits-roblox.pages.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : summer-sun-8b7b.alvertahenderson790c9b1.workers.dev [url:tif.mini.txt]
@@ -19466,6 +20381,9 @@
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : supportrecover.s3.eu-north-1.amazonaws.com [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : supports-metabussiness.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : surcapitencia-pro.pages.dev [url:tif.mini.txt]
@@ -19581,6 +20499,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : syntax1908.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : synthalora-shop.pages.dev [url:tif.mini.txt]
+
   WL : *.b-cdn.net [static]  covers subdomain
   BL : system-beta.b-cdn.net [url:small.oisd.nl]
 
@@ -19613,6 +20534,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : t.vwgze.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : t6456y5g456hyg65yh.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : t81zn28jpnk70e8rt4w0.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
@@ -19734,6 +20658,12 @@
   WL : *.netlify.app [static]  covers subdomain
   BL : techniczny-alert.netlify.app [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : techtrondata-d1.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tees-whatppd.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : telegramnotify.streamminer95.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
@@ -19768,6 +20698,9 @@
   BL : telmavi-kxt-zenquro-c9x3dp45.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : telqumi-kxt-zenvori-a8x4dp39.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : telvora-gld-felquro-r6t4hp30.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -19787,6 +20720,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : terbium-46q.pages.dev [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : termavisesolution-com.pages.dev [url:tif.mini.txt]
 
   WL : *.netlify.app [static]  covers subdomain
   BL : terminal-repair.netlify.app [url:tif.mini.txt]
@@ -19819,6 +20755,9 @@
   BL : test.mcfind.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : testmyaa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : testpage-9y5.pages.dev [url:domains.txt]
 
   WL : *.firefox.com [static]  covers subdomain
@@ -19837,6 +20776,12 @@
   BL : tfsg789psuhrggbpk167.s3.ap-south-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : tg546y65y56hgythytt.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tgxj9-4d0-fu3g-s53z5-12122026-aa.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : thalvoxboost-click.pages.dev [url:tif.mini.txt]
 
   WL : *.workers.dev [static]  covers subdomain
@@ -19847,9 +20792,6 @@
 
   WL : *.github.io [static]  covers subdomain
   BL : theajack.github.io [url:abuse.ch-threatfox-hostfile.txt]
-
-  WL : *.pages.dev [static]  covers subdomain
-  BL : thecoldworld-webrtc-m0.pages.dev [url:domains.txt]
 
   WL : *.b-cdn.net [static]  covers subdomain
   BL : thepornguy.b-cdn.net [url:nsfw.txt]
@@ -19942,6 +20884,9 @@
   BL : tiny-shadow-a15a.edmondkeith863v4m2.workers.dev [url:tif.mini.txt]
 
   WL : *.workers.dev [static]  covers subdomain
+  BL : tiny-smoke-7070.robbiewatkins31.workers.dev [url:domains.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
   BL : tiny-truth-489c.breanneford911alm4.workers.dev [url:tif.mini.txt]
 
   WL : *.netlify.app [static]  covers subdomain
@@ -19950,11 +20895,17 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : tissue.ncsgo.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.workers.dev [static]  covers subdomain
+  BL : titushoustonuseh.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : tiwschool.vercel.app [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : tksxv6okt0v9pz5-lo6n5mp1thhi10zevyljrp1s.vercel.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tm-whatsapp.pages.dev [url:domains.txt]
 
   WL : *.firebaseio.com [static]  covers subdomain
   BL : tmessages2.firebaseio.com [url:domains.txt]
@@ -19976,6 +20927,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : tncvmkasxmvldlsfowepxcvksdf-jasdjjx.vercel.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : to-games-on-roblox.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : tokap.s3-ap-southeast-1.amazonaws.com [url:doh-vpn-proxy-bypass.txt]
@@ -20001,6 +20955,9 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : tomato.ncsgo.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tonlockapp.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : too.wiwgf.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
@@ -20009,6 +20966,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : tool.wiwgf.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : top-10-roblox-dragon-games.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : top-ai-nsfw.pages.dev [url:nsfw.txt]
@@ -20196,6 +21156,9 @@
   WL : trkn.us [url:whitelist-referral.txt]
   BL : trkn.us [url:filter_1.txt]
 
+  WL : *.vercel.app [static]  covers subdomain
+  BL : trmobiledenizemenum.vercel.app [url:domains.txt]
+
   WL : *.pages.dev [static]  covers subdomain
   BL : tronixgpt-shop.pages.dev [url:tif.mini.txt]
 
@@ -20222,6 +21185,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : trust-wallet4.vercel.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : trustt--wallet.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : trustwallet-lime.vercel.app [url:tif.mini.txt]
@@ -20292,8 +21258,29 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : tw-acccountca-center-help-metaes.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tw-acccountlg-center-help-metabusiness.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tw-acccountqg-center-help-metabusiness.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tw-acccountra-center-help-metabusiness.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tw-acccountta-center-help-metabusiness.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tw-acccountva-center-help-metabusiness.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : tw-acccountzg-center-helps-metase.pages.dev [url:domains.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : tw-account-update.s3-website-eu-west-1.amazonaws.com [url:tif.mini.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : twilight-forest-1f96.yangkunlover.workers.dev [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
   BL : twilight-mountain-8f54.rosannadorothy5683vb1.workers.dev [url:tif.mini.txt]
@@ -20318,6 +21305,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : u888safepage.public-f1c.workers.dev [url:gambling.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : ub2fw-49y-nnis-07urh-05-10-2026-aa.pages.dev [url:domains.txt]
 
   WL : *.fastly.net [static]  covers subdomain
   BL : ubgus.freetls.fastly.net [url:doh-vpn-proxy-bypass.txt]
@@ -20523,6 +21513,15 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : urotrin-shop.pages.dev [url:tif.mini.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : ury-1ij-gwxrm7-87v-yjsh-n2cmgi.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : us-bits-ofgold-login.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : us-ledger-desktop.pages.dev [url:domains.txt]
+
   WL : *.zoom.us [static]  covers subdomain
   BL : us04logfiles.zoom.us [url:filter_1.txt]
 
@@ -20585,6 +21584,9 @@
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : v-4loqpt2kg6dgdgdzcb.s3.ap-south-1.amazonaws.com [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : v2pech-gg5hz-2n2e-33gwe-8cqd8.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : v4-ai14.vercel.app [url:doh-vpn-proxy-bypass.txt]
@@ -20749,6 +21751,9 @@
   BL : veloryxnexorin-system-com.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : velqumi-kxt-qanveta-r5t7fc92.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : velquni-kxt-qanveta-r5t7fc92.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -20780,6 +21785,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : velzani-kavluko-cu12.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : velzani-kervmuko-zavdelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : velzani-zavmuko-ravkelo-cu.pages.dev [url:domains.txt]
@@ -20895,6 +21903,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : videoavarii17-sbs.pages.dev [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.vercel.app [static]  covers subdomain
+  BL : viecomcast5.vercel.app [url:tif.mini.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : view-shared-document-reviewpending-document.workers.dev [url:tif.mini.txt]
 
@@ -20954,6 +21965,9 @@
 
   WL : *.netlify.app [static]  covers subdomain
   BL : vodafone-ar.netlify.app [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : voice-message-on-whatsapp.pages.dev [url:domains.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : void.radio.fm.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
@@ -21099,9 +22113,6 @@
   WL : *.vercel.app [static]  covers subdomain
   BL : vscode-toolkit-settings.vercel.app [url:abuse.ch-threatfox-hostfile.txt]
 
-  WL : *.amazonaws.com [static]  covers subdomain
-  BL : vssris8yu8f2lyxenfoxeacjm26fun.s3.eu-west-1.amazonaws.com [url:tif.mini.txt]
-
   WL : *.pages.dev [static]  covers subdomain
   BL : vtickblusppl.pages.dev [url:tif.mini.txt]
 
@@ -21150,6 +22161,9 @@
   WL : *.amazonaws.com [static]  covers subdomain
   BL : w6wgmwa4bd.execute-api.us-east-1.amazonaws.com [url:doh-vpn-proxy-bypass.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : wallet-trust-eng.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : wallet.metamask-recovery.workers.dev [url:domains.txt]
 
@@ -21176,6 +22190,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : warebelegstein-shop.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : warwick-ledger.pages.dev [url:domains.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : wasnj0vki.s3.eu-central-1.amazonaws.com [url:tif.mini.txt]
@@ -21209,6 +22226,9 @@
 
   WL : *.workers.dev [static]  covers subdomain
   BL : weathered-pond-d08f.kelliekarl1521am4-1bd.workers.dev [url:tif.mini.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : weathered-term-d2ca.daryllisa6i9217ppj7.workers.dev [url:tif.mini.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : web-ivcbrasil-tag.s3.us-west-2.amazonaws.com [url:small.oisd.nl]
@@ -21300,6 +22320,9 @@
   WL : *.azure.com [static]  covers subdomain
   BL : westusserverfor.westus2.cloudapp.azure.com [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.workers.dev [static]  covers subdomain
+  BL : westynvillegasnfrs.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : wet-tr.vercel.app [url:tif.mini.txt]
 
@@ -21331,10 +22354,19 @@
   BL : whatsapp-acw.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : whatsapp-eqg.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : whatsapp-for-live-cams.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : whatsapp-for-sexss.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : whatsapp-freeaccsess.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : whatsapp-sex-group.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : whatsapp-sexx-eo3.pages.dev [url:domains.txt]
@@ -21352,6 +22384,12 @@
   BL : whatsappfordate.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : whatsappforu.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : whatsappfourdating.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : whatsappfuns3x.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -21364,13 +22402,31 @@
   BL : whatsapphot69.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : whatsappl-iveroom.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : whatsapplivegirlpssy.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : whatsappliveonly.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : whatsapplovelyme.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : whatsappme-for-69.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : whatsappme-for-ssexs.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : whatsappme-telegramonly12.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : whatsappme123.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : whatsappme28.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : whatsappme4-85d.pages.dev [url:domains.txt]
@@ -21397,6 +22453,9 @@
   BL : whatsappplinkszv654.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : whatsappsexonly.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : whatsappsexs.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -21406,10 +22465,22 @@
   BL : whatsappsexxxxx-5m8.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : whatsapptest.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : whatsappxx-1ie.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : whatsup-kmaar.vercel.app [url:tif.mini.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : white-truth-c988.purple-band-a5f9.workers.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : who-is-the-best-roblox-dev.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : why-are-popular-roblox-games-bad.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : wielunkapitektron-click.pages.dev [url:tif.mini.txt]
@@ -21419,6 +22490,9 @@
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : william.tienda.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
+  BL : willowy-scone-034d1c.netlify.app [url:domains.txt]
 
   WL : *.cloudflare.net [static]  covers subdomain
   BL : wilway.today.cdn.cloudflare.net [url:doh-vpn-proxy-bypass.txt]
@@ -21481,6 +22555,9 @@
   BL : wompanalytics.azurewebsites.net [url:small.oisd.nl]
 
   WL : *.netlify.app [static]  covers subdomain
+  BL : wonderful-belekoy-e350b8.netlify.app [url:domains.txt]
+
+  WL : *.netlify.app [static]  covers subdomain
   BL : wordpress-ionos-validation10102908.netlify.app [url:domains.txt]
 
   WL : *.workers.dev [static]  covers subdomain
@@ -21516,6 +22593,9 @@
   WL : *.workers.dev [static]  covers subdomain
   BL : wreck.wiwgf.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : wrfiyppy-trjb852g8-082180028-7vn0gwenhs.pages.dev [url:domains.txt]
+
   WL : *.workers.dev [static]  covers subdomain
   BL : write567.hxjcj-klolko.workers.dev [url:abuse.ch-threatfox-hostfile.txt]
 
@@ -21524,6 +22604,9 @@
 
   WL : *.vercel.app [static]  covers subdomain
   BL : wupwh-h19h.vercel.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : wvjpi-tt7-rsb9-wmtqq-26-09-2026-hh.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : ww1dj-eke-1rxz-1viqx-15122026-aa.pages.dev [url:domains.txt]
@@ -21561,6 +22644,9 @@
   WL : *.pages.dev [static]  covers subdomain
   BL : x20ud-d89-8wfp-jx0y8-15122026-aa.pages.dev [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : x222j-po2-gdu4-0353y-12122026-aa.pages.dev [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : x2prmqahijg52wg2glkjdkymwlpln3ujt5m16-hiu14s.vercel.app [url:tif.mini.txt]
 
@@ -21582,6 +22668,9 @@
   WL : *.b-cdn.net [static]  covers subdomain
   BL : xasiat.b-cdn.net [url:nsfw.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : xavzelo-mpt-funqari-h5d9ka36.pages.dev [url:domains.txt]
+
   WL : *.amazonaws.com [static]  covers subdomain
   BL : xbasugigqiuegiwqdbsx.s3.ap-northeast-1.amazonaws.com [url:tif.mini.txt]
 
@@ -21590,6 +22679,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : xelqula-kxt-farmora-r9t5hq62-7nh.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : xelquza-kig-belxora-c8x5fq41.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : xelveta-zxt-morqula-c5x9fq24.pages.dev [url:domains.txt]
@@ -21612,8 +22704,14 @@
   WL : *.supabase.co [static]  covers subdomain
   BL : xeytbzpszyenxghvjuoa.supabase.co [url:domains.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : xeyyoc05-bmevkmghvl-zs4yudl-x3os3o1.pages.dev [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : xfdc27s-c02s.vercel.app [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : xflihwa5te8nzknv6k.pages.dev [url:abuse.ch-threatfox-hostfile.txt]
 
   WL : xg4ken.com [url:whitelist-referral.txt]
   BL : xg4ken.com [url:serverlist.php?hostformat=hosts&showintro=0&mimetype=plainte]
@@ -21623,6 +22721,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : xjitjx-e7h8-2ha44-4dy7-yuob.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : xmainchain.pages.dev [url:domains.txt]
 
   WL : *.vercel.app [static]  covers subdomain
   BL : xn--80aaaiccedacea9abbabdbaaab9axcc2cgnhijpjkciedoedd5cbvcb1qml.vercel.app [url:tif.mini.txt]
@@ -21726,6 +22827,9 @@
   WL : *.b-cdn.net [static]  covers subdomain
   BL : yesnn.b-cdn.net [url:nsfw.txt]
 
+  WL : *.pages.dev [static]  covers subdomain
+  BL : yf3sh-1ow-ob42-kcg72-15122026-aa.pages.dev [url:domains.txt]
+
   WL : *.vercel.app [static]  covers subdomain
   BL : yg4nz39gb67mardc4rsw00et23c2bvwylfs32-h06.vercel.app [url:tif.mini.txt]
 
@@ -21761,6 +22865,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : yukoncreditavale-shop.pages.dev [url:tif.mini.txt]
+
+  WL : *.amazonaws.com [static]  covers subdomain
+  BL : yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com [url:tif.mini.txt]
 
   WL : *.amazonaws.com [static]  covers subdomain
   BL : yynjz9c10zwtalv6harp.s3.us-east-1.amazonaws.com [url:tif.mini.txt]
@@ -21811,10 +22918,16 @@
   BL : zavdori-rulmero-kavzelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : zavkari-zermuko-kervdelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : zavkelo-mavdari-rulzumo-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zavkelo-mavlani-cu12.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : zavlori-kavmuko-ravzani.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zavlori-kervani-velmuko-cu.pages.dev [url:domains.txt]
@@ -21836,6 +22949,12 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zavmuko-kelmelo-rulzari-cu.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : zavzani-mavzelo-kervmari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : zavzelo-mavdori-kavluko.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zavzuko-dazmari-kervdelo.pages.dev [url:domains.txt]
@@ -21865,6 +22984,9 @@
   BL : zennewinstholm-digital.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : zeon-grow-site.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : zeqvornixai-click.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -21874,10 +22996,16 @@
   BL : zermuko-kavlani-veldari.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : zermuko-mavkari-kavdori.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : zermuko-ravdari-kelvani-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zermuko-velvori-ruldari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : zerquro-kxt-belmavi-a8x3fq71.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zerteyuhuiehioq-iurehbrkieriohre.pages.dev [url:tif.mini.txt]
@@ -21940,6 +23068,9 @@
   BL : zorevantagpt-click.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : zorkari-dazvuko-velmelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : zorkari-mavdori-zulvani.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -21952,6 +23083,9 @@
   BL : zorkelo-mavlori-kavzani.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : zorkelo-velmari-ruldumo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : zorkumo-kervlani-zavdelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -21962,6 +23096,9 @@
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zorkumo-rulvani-davzari-cu.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : zormela-kxt-felquni-c1x6fq74.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zp937-su0-gnbi-m9o1r-12122026-aa.pages.dev [url:domains.txt]
@@ -21979,6 +23116,9 @@
   BL : zu6f3-hsj-vf4o-bm3x0-11122026-aa.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : zulmero-dazvori-kervmari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : zulmero-kavdari-rulvani.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -21988,7 +23128,13 @@
   BL : zulvani-dorkumo-mavkori.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : zulvani-kavdelo-rulzari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : zulvani-rulmari-kavdelo.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : zulvani-rulmari-zermelo.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zulvori-dazkumo-kavmari-cu.pages.dev [url:domains.txt]
@@ -22003,6 +23149,9 @@
   BL : zulvoriax-click.pages.dev [url:tif.mini.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : zulvuko-dazmero-mavkari.pages.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : zulzari-dorkumo-ravmelo-cu.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
@@ -22015,7 +23164,16 @@
   BL : zva-186.global.ssl.fastly.net [url:doh-vpn-proxy-bypass.txt]
 
   WL : *.pages.dev [static]  covers subdomain
+  BL : zw7os-s9x3-j52n-vhy-06f-nyw.pages.dev [url:domains.txt]
+
+  WL : *.workers.dev [static]  covers subdomain
+  BL : zyadpaypal.workers.dev [url:domains.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
   BL : zykanordrift-click.pages.dev [url:tif.mini.txt]
+
+  WL : *.pages.dev [static]  covers subdomain
+  BL : zypfw-myq-4vza-w6oq7-27-09-2026-hh.pages.dev [url:domains.txt]
 
   WL : *.pages.dev [static]  covers subdomain
   BL : zyskont-pro.pages.dev [url:tif.mini.txt]
