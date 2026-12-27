@@ -1,0 +1,20 @@
+name: Build DNS filter
+on:
+  schedule:
+    - cron: "0 18 * * *"   # 00:00 Dhaka
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node build.mjs
+      - name: Publish to the filter branch (single commit, no history)
+        run: |
+          cd dist
+          git init -q -b filter
+          git add .
+          git -c user.name=filter-bot -c user.email=filter-bot@users.noreply.github.com commit -qm "filter update"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" filter
