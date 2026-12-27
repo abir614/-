@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-12",
+  "version": "2026-12-28",
   "dns_over_https": [
     {
       "provider": "Quad9",
@@ -7,34 +7,19 @@
       "aura": "high"
     },
     {
-      "provider": "AdGuard DNS",
-      "url": "https://unfiltered.adguard-dns.com/dns-query",
-      "aura": "medium"
+      "provider": "Mozilla",
+      "url": "https://mozilla.cloudflare-dns.com/dns-query",
+      "aura": "high"
     },
     {
-      "provider": "Control D",
-      "url": "https://freedns.controld.com/p0",
-      "aura": "medium"
+      "provider": "Tiarap",
+      "url": "https://doh.tiar.app/dns-query",
+      "aura": "high"
     },
     {
-      "provider": "LibreDNS",
-      "url": "https://doh.libredns.gr/dns-query",
-      "aura": "medium"
-    },
-    {
-      "provider": "CleanBrowsing",
-      "url": "https://doh.cleanbrowsing.org/doh/unfiltered/",
-      "aura": "medium"
-    },
-    {
-      "provider": "Hurricane Electric",
-      "url": "https://ordns.he.net/dns-query",
-      "aura": "low"
-    },
-    {
-      "provider": "OneDNS",
-      "url": "https://doh-pure.onedns.net/dns-query",
-      "aura": "low"
+      "provider": "DNSlify",
+      "url": "https://doh.dnslify.com/dns-query",
+      "aura": "high"
     },
     {
       "provider": "Applied Privacy",
@@ -47,26 +32,6 @@
       "aura": "high"
     },
     {
-      "provider": "UncensoredDNS",
-      "url": "https://anycast.uncensoreddns.org/dns-query",
-      "aura": "medium"
-    },
-    {
-      "provider": "dnsforge",
-      "url": "https://blank.dnsforge.de/dns-query",
-      "aura": "medium"
-    },
-    {
-      "provider": "Switch DNS",
-      "url": "https://dns.switch.ch/dns-query",
-      "aura": "medium"
-    },
-    {
-      "provider": "CZ.NIC ODVR",
-      "url": "https://odvr.nic.cz/doh",
-      "aura": "medium"
-    },
-    {
       "provider": "Njalla",
       "url": "https://dns.njal.la/dns-query",
       "aura": "high"
@@ -75,11 +40,6 @@
       "provider": "DNS4EU (Unfiltered)",
       "url": "https://unfiltered.joindns4.eu/dns-query",
       "aura": "high"
-    },
-    {
-      "provider": "Quad101 (TWNIC)",
-      "url": "https://dns.twnic.tw/dns-query",
-      "aura": "medium"
     },
     {
       "provider": "Andrews & Arnold",
@@ -92,58 +52,13 @@
       "aura": "high"
     },
     {
-      "provider": "Belnet",
-      "url": "https://dns.belnet.be/dns-query",
-      "aura": "medium"
-    },
-    {
-      "provider": "CERT Estonia",
-      "url": "https://dns.cert.ee/dns-query",
-      "aura": "medium"
-    },
-    {
-      "provider": "arnor.org",
-      "url": "https://nsec.arnor.org/dns-query",
-      "aura": "medium"
-    },
-    {
       "provider": "FDN - French Data Network",
       "url": "https://ns0.fdn.fr/dns-query",
       "aura": "high"
     },
     {
-      "provider": "Snopyta",
-      "url": "https://doh.snopyta.org/dns-query",
-      "aura": "high"
-    },
-    {
-      "provider": "Tiarap",
-      "url": "https://doh.tiar.app/dns-query",
-      "aura": "high"
-    },
-    {
-      "provider": "Gandi",
-      "url": "https://dns.gandi.net/dns-query",
-      "aura": "medium"
-    },
-    {
-      "provider": "FFmuc",
-      "url": "https://doh.ffmuc.net/dns-query",
-      "aura": "medium"
-    },
-    {
       "provider": "DNSHome",
       "url": "https://dns.dnshome.de/dns-query",
-      "aura": "high"
-    },
-    {
-      "provider": "DNSlify",
-      "url": "https://doh.dnslify.com/dns-query",
-      "aura": "high"
-    },
-    {
-      "provider": "42l",
-      "url": "https://doh.42l.fr/dns-query",
       "aura": "high"
     },
     {
@@ -177,23 +92,48 @@
       "aura": "high"
     },
     {
-      "provider": "BlahDNS",
-      "url": "https://doh-de.blahdns.com/dns-query",
-      "aura": "medium"
-    },
-    {
-      "provider": "Mozilla",
-      "url": "https://mozilla.cloudflare-dns.com/dns-query",
+      "provider": "CIRA Canadian Shield (Private)",
+      "url": "https://private.canadianshield.cira.ca/dns-query",
       "aura": "high"
     },
     {
-      "provider": "Google Public DNS",
-      "url": "https://dns.google/dns-query",
-      "aura": "low"
+      "provider": "Blokada DNS",
+      "url": "https://dns.blokada.org/dns-query",
+      "aura": "high"
+    },
+    {
+      "provider": "Snopyta",
+      "url": "https://doh.snopyta.org/dns-query",
+      "aura": "high"
+    },
+    {
+      "provider": "42l",
+      "url": "https://doh.42l.fr/dns-query",
+      "aura": "high"
+    },
+    {
+      "provider": "RethinkDNS",
+      "url": "https://max.rethinkdns.com/dns-query",
+      "aura": "high"
+    },
+    {
+      "provider": "AdGuard DNS",
+      "url": "https://unfiltered.adguard-dns.com/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "Control D",
+      "url": "https://freedns.controld.com/p0",
+      "aura": "medium"
     },
     {
       "provider": "NextDNS",
       "url": "https://dns.nextdns.io/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "Quad101 (TWNIC)",
+      "url": "https://dns.twnic.tw/dns-query",
       "aura": "medium"
     },
     {
@@ -202,9 +142,79 @@
       "aura": "medium"
     },
     {
+      "provider": "CleanBrowsing",
+      "url": "https://doh.cleanbrowsing.org/doh/unfiltered/",
+      "aura": "medium"
+    },
+    {
+      "provider": "LibreDNS",
+      "url": "https://doh.libredns.gr/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "UncensoredDNS",
+      "url": "https://anycast.uncensoreddns.org/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "dnsforge",
+      "url": "https://blank.dnsforge.de/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "Switch DNS",
+      "url": "https://dns.switch.ch/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "CZ.NIC ODVR",
+      "url": "https://odvr.nic.cz/doh",
+      "aura": "medium"
+    },
+    {
+      "provider": "Belnet",
+      "url": "https://dns.belnet.be/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "CERT Estonia",
+      "url": "https://dns.cert.ee/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "arnor.org",
+      "url": "https://nsec.arnor.org/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "Gandi",
+      "url": "https://dns.gandi.net/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "FFmuc",
+      "url": "https://doh.ffmuc.net/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "BlahDNS",
+      "url": "https://doh-de.blahdns.com/dns-query",
+      "aura": "medium"
+    },
+    {
       "provider": "HageZi",
       "url": "https://root.hagezi.org/dns-query",
       "aura": "medium"
+    },
+    {
+      "provider": "SecureDNS.eu",
+      "url": "https://doh.securedns.eu/dns-query",
+      "aura": "medium"
+    },
+    {
+      "provider": "Google Public DNS",
+      "url": "https://dns.google/dns-query",
+      "aura": "low"
     },
     {
       "provider": "OpenDNS",
@@ -222,29 +232,19 @@
       "aura": "low"
     },
     {
-      "provider": "Yandex DNS",
-      "url": "https://common.dot.dns.yandex.net/dns-query",
+      "provider": "Hurricane Electric",
+      "url": "https://ordns.he.net/dns-query",
       "aura": "low"
     },
     {
-      "provider": "RethinkDNS",
-      "url": "https://max.rethinkdns.com/dns-query",
-      "aura": "high"
+      "provider": "OneDNS",
+      "url": "https://doh-pure.onedns.net/dns-query",
+      "aura": "low"
     },
     {
-      "provider": "CIRA Canadian Shield (Private)",
-      "url": "https://private.canadianshield.cira.ca/dns-query",
-      "aura": "high"
-    },
-    {
-      "provider": "Blokada DNS",
-      "url": "https://dns.blokada.org/dns-query",
-      "aura": "high"
-    },
-    {
-      "provider": "SecureDNS.eu",
-      "url": "https://doh.securedns.eu/dns-query",
-      "aura": "medium"
+      "provider": "Yandex DNS",
+      "url": "https://common.dot.dns.yandex.net/dns-query",
+      "aura": "low"
     },
     {
       "provider": "Verisign Public DNS",
