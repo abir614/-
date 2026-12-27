@@ -1,7 +1,7 @@
 name: Build DNS filter
 on:
   schedule:
-    - cron: "0 18 * * *"   # 00:00 Dhaka
+    - cron: "10 10 * * *"
   workflow_dispatch:
 permissions:
   contents: write
