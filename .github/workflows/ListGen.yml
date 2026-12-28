@@ -2,7 +2,7 @@ name: Generate Blocklist & Whitelist
 
 on:
   schedule:
-    - cron: '10 10 * * *'
+    - cron: '01 10 * * *'
   workflow_dispatch:
     inputs:
       force:
