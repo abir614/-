@@ -1,0 +1,88 @@
+name: Build DNS filter
+on:
+  schedule:
+    - cron: "10 10 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the filter
+        run: |
+          node --input-type=module <<'JS'
+          // Builds the filter from the lists in this repo. Run by GitHub Actions.
+          import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+          import { createHash } from "node:crypto";
+          import { isIPv4, isIPv6 } from "node:net";
+
+          const BYTES = 8388608, HASHES = 18, mask = BYTES * 8 - 1;
+          const words = new Uint32Array(BYTES / 4);
+
+          function insert(d) {
+            let e = 2166136261, s = 16777619;
+            for (let i = 0; i < d.length; i++) {
+              const c = d.charCodeAt(i) | 32;
+              e = Math.imul(e ^ c, 16777619);
+              s = Math.imul(s ^ c, 1540483477);
+              s = (s << 13) | (s >>> 19);
+            }
+            e ^= e >>> 16; e = Math.imul(e, 2246822507); e ^= e >>> 13; e = Math.imul(e, 3266489909); e ^= e >>> 16;
+            s ^= s >>> 16; s = Math.imul(s, 2246822507); s ^= s >>> 13; s = Math.imul(s, 3266489909); s ^= s >>> 16;
+            s = (s | 1) >>> 0; e >>>= 0;
+            for (let n = 0; n < HASHES; n++) {
+              const bit = (e + Math.imul(n, s)) & mask;
+              words[bit >>> 5] |= 1 << (bit & 31);
+            }
+          }
+
+          // the Worker compares "1.2.3.4" for IPv4 and 32 hex digits for IPv6
+          function ipKey(t) {
+            if (isIPv4(t)) return t;
+            if (!isIPv6(t) || t.includes(".") || t.includes("%")) return null;
+            const [a, b] = t.split("::").map(x => (x ? x.split(":") : []));
+            const g = b === undefined ? a : [...a, ...Array(8 - a.length - b.length).fill("0"), ...b];
+            return g.map(x => x.padStart(4, "0")).join("");
+          }
+
+          const blockIps = [], allowIps = [];
+
+          function load(name, totalFile, add, ipList) {
+            let domains = 0, ips = 0;
+            for (const raw of readFileSync(name, "utf8").split("\n")) {
+              const line = raw.trim().toLowerCase();
+              if (!line || line.startsWith("#")) continue;
+              const wild = line.startsWith("*."), d = wild ? line.slice(2) : line;
+              const ip = ipKey(d);
+              if (ip) { ipList.push(ip); ips++; continue; }
+              if (!/^[^\s\/^|]+\.[^\s\/^|]+$/.test(d) || d.length > 253) throw new Error(`Bad line in ${name}: ${line}`);
+              add(d, wild); domains++;
+            }
+            const expected = Number(readFileSync(totalFile, "utf8").replace(/\D/g, ""));
+            if (domains + ips !== expected) throw new Error(`${name}: loaded ${domains + ips}, total file says ${expected}`);
+            return { domains, ips };
+          }
+
+          const allowExact = [], allowWild = [], blockExact = [];
+          const allow = load("whitelist.txt", "total_whitelisted.txt", (d, w) => (w ? allowWild : allowExact).push(d), allowIps);
+          const block = load("blocklist.txt", "total_blocked.txt", (d, w) => (w ? insert(d) : blockExact.push(d)), blockIps);
+
+          const bin = Buffer.from(words.buffer);
+          const file = "filter-" + createHash("sha256").update(bin).digest("hex").slice(0, 12) + ".bin";
+          mkdirSync("dist", { recursive: true });
+          writeFileSync("dist/" + file, bin);
+          const meta = { file, bytes: BYTES, hashes: HASHES, builtAt: new Date().toISOString(),
+            blocked: block.domains, whitelisted: allow.domains, ipLines: { blocked: block.ips, whitelisted: allow.ips },
+            allowExact, allowWild, blockExact, ips: blockIps, allowIps };
+          writeFileSync("dist/meta.json", JSON.stringify(meta));
+          console.log({ file, blocked: block, whitelisted: allow });
+          JS
+      - name: Publish to the filter branch (single commit, no history)
+        run: |
+          cd dist
+          git init -q -b filter
+          git add .
+          git -c user.name=filter-bot -c user.email=filter-bot@users.noreply.github.com commit -qm "filter update"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" filter
